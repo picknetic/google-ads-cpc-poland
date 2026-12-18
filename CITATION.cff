@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+type: dataset
+title: "Google Ads cost per click in Poland, 55 industries"
+authors:
+  - family-names: Norets
+    given-names: Daniel
+    affiliation: Picknetic
+date-released: 2026-12-17
+version: "2026-12"
+license: CC-BY-4.0
+url: "https://picknetic.com/pl/blog/ceny-klikniecia-google-ads/"
+keywords:
+  - google-ads
+  - cpc
+  - cost-per-click
+  - poland
+  - keyword-planner
