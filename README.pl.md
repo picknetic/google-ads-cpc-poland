@@ -2,6 +2,8 @@
 
 Stawki za miejsce na górze strony dla 238 fraz, cała Polska i sześć miast. Dane z 7 grudnia 2026 roku, wszystkie kwoty w złotych.
 
+Dane przygotowane przez agencję Google Ads [Picknetic](https://picknetic.com/).
+
 Najwięcej za kliknięcie płacą biura rachunkowe, od 7,17 do 79,01 zł. Najmniej płacą sklepy z drukarkami 3D, od 0,18 do 1,15 zł.
 
 Więcej w artykule [Ile kosztuje kliknięcie w Google Ads w Polsce](https://picknetic.com/pl/blog/ceny-klikniecia-google-ads/).

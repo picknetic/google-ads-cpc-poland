@@ -2,6 +2,8 @@
 
 Top of page bids for 238 Polish keywords, for the whole country and six cities. Collected on 7 December 2026. All prices are in Polish zloty (PLN).
 
+Data by [Picknetic](https://picknetic.com/), a Google Ads agency.
+
 The most expensive clicks are for accounting firms, 7.17 to 79.01 PLN. The cheapest are for 3D printers, 0.18 to 1.15 PLN.
 
 Source article in Polish, with charts and comments, [Ile kosztuje kliknięcie w Google Ads w Polsce](https://picknetic.com/pl/blog/ceny-klikniecia-google-ads/).
