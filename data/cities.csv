@@ -1,0 +1,220 @@
+city,industry_en,industry_pl,low_bid_pln,high_bid_pln,avg_monthly_searches,keywords_used
+Warsaw,Divorce lawyer,"Adwokat, rozwód",5.18,18.09,1400,5
+Warsaw,Criminal defence lawyer,Adwokat karny,9.36,25.43,30,2
+Warsaw,Dental implants,Implanty zębów,2.05,11.43,3460,5
+Warsaw,Orthodontist,Ortodonta,2.11,6.27,10190,5
+Warsaw,Dentist,Stomatolog,2.46,8.06,34470,5
+Warsaw,Aesthetic medicine,Medycyna estetyczna,1.66,4.85,6240,4
+Warsaw,Psychologist and psychotherapy,Psycholog i psychoterapia,3.84,11.5,11080,5
+Warsaw,Physiotherapy,Fizjoterapia,1.74,4.63,8830,4
+Warsaw,Laser eye surgery,Laserowa korekcja wzroku,1.16,7.57,3240,4
+Warsaw,Vet,Weterynarz,0.82,4.49,35280,3
+Warsaw,Plumber,Hydraulik,4.34,12.71,4730,5
+Warsaw,Electrician,Elektryk,2.34,12.39,4000,4
+Warsaw,Roofer,Dekarz,2.39,8.89,2250,5
+Warsaw,Windows and doors,Okna i drzwi,1.08,5.62,8080,5
+Warsaw,Heat pumps,Pompy ciepła,1.24,3.9,7570,4
+Warsaw,Solar panels,Fotowoltaika,1.26,3.67,19900,5
+Warsaw,Air conditioning,Klimatyzacja,1.93,7.18,11590,4
+Warsaw,Home renovation,Wykończenie wnętrz,4.07,11.43,1770,5
+Warsaw,Fitted kitchens,Kuchnie na wymiar,1.29,4.66,9690,4
+Warsaw,Removals,Przeprowadzki,6.2,25.7,1840,4
+Warsaw,Cleaning company,Firma sprzątająca,2.74,12.61,2940,5
+Warsaw,Locksmith,Ślusarz,7.12,29.89,2200,4
+Warsaw,Car detailing,Auto detailing,1.33,3.32,3600,5
+Warsaw,Car mechanic,Mechanik,2.32,8.48,27270,5
+Warsaw,Car rental,Wynajem samochodów,1.83,7.23,11300,4
+Warsaw,Roadside assistance,Pomoc drogowa,6.98,32.63,4420,4
+Warsaw,Car buying service,Skup aut,3.07,9.92,2960,4
+Warsaw,Accounting firm,Biuro rachunkowe,9.93,94.87,6660,5
+Warsaw,Estate agent,Biuro nieruchomości,5.72,19.18,3110,5
+Warsaw,English course,Kurs angielskiego,5.59,28.33,2160,4
+Warsaw,Driving school,Prawo jazdy,1.04,1.92,5540,3
+Warsaw,Translation services,Tłumaczenia,6.18,21.12,3180,4
+Warsaw,Staffing agency,Agencja pracy,2.03,7.85,1590,4
+Warsaw,Wedding venue,Sala weselna,1.96,4.99,22700,4
+Warsaw,Wedding photographer,Fotograf ślubny,1.62,5.66,790,4
+Warsaw,Meal delivery diet,Catering dietetyczny,3.68,17.32,3840,3
+Warsaw,Gym and personal trainer,Siłownia i trener,1.15,5.56,42580,4
+Krakow,Divorce lawyer,"Adwokat, rozwód",2.96,14.86,310,5
+Krakow,Dental implants,Implanty zębów,2.35,7.56,870,4
+Krakow,Orthodontist,Ortodonta,1.27,6.05,2980,5
+Krakow,Dentist,Stomatolog,2.1,6.81,11260,5
+Krakow,Aesthetic medicine,Medycyna estetyczna,1.47,5.04,1950,4
+Krakow,Psychologist and psychotherapy,Psycholog i psychoterapia,2.15,7.99,3430,5
+Krakow,Physiotherapy,Fizjoterapia,1.33,4.3,3530,4
+Krakow,Laser eye surgery,Laserowa korekcja wzroku,1.35,6.28,760,4
+Krakow,Vet,Weterynarz,0.98,4.79,10480,3
+Krakow,Plumber,Hydraulik,1.98,8.78,1300,5
+Krakow,Electrician,Elektryk,1.73,6.35,1340,3
+Krakow,Roofer,Dekarz,2.71,14.02,1100,4
+Krakow,Windows and doors,Okna i drzwi,1.31,4.61,2300,5
+Krakow,Heat pumps,Pompy ciepła,1.18,5.63,2210,4
+Krakow,Solar panels,Fotowoltaika,1.63,3.48,5220,5
+Krakow,Air conditioning,Klimatyzacja,1.22,6.23,3540,4
+Krakow,Home renovation,Wykończenie wnętrz,4.66,13.37,680,5
+Krakow,Fitted kitchens,Kuchnie na wymiar,1.26,4.4,1870,4
+Krakow,Removals,Przeprowadzki,3.79,13.78,550,3
+Krakow,Cleaning company,Firma sprzątająca,3.71,8.41,1100,5
+Krakow,Locksmith,Ślusarz,1.94,11.65,730,4
+Krakow,Car detailing,Auto detailing,1.58,5.22,1060,5
+Krakow,Car mechanic,Mechanik,2.17,7.59,8770,4
+Krakow,Car rental,Wynajem samochodów,1.62,6.51,3400,4
+Krakow,Roadside assistance,Pomoc drogowa,5.5,26.42,1870,4
+Krakow,Car buying service,Skup aut,3.46,8.91,840,4
+Krakow,Accounting firm,Biuro rachunkowe,7.22,58.01,2090,4
+Krakow,Estate agent,Biuro nieruchomości,4.26,9.52,960,5
+Krakow,English course,Kurs angielskiego,4.43,26.19,740,4
+Krakow,Driving school,Prawo jazdy,0.96,1.86,1560,3
+Krakow,Translation services,Tłumaczenia,4.17,16.31,740,4
+Krakow,Staffing agency,Agencja pracy,1.3,6.65,310,3
+Krakow,Wedding venue,Sala weselna,1.06,3.91,13590,4
+Krakow,Wedding photographer,Fotograf ślubny,1.52,5.48,280,4
+Krakow,Meal delivery diet,Catering dietetyczny,2.99,15.42,970,3
+Krakow,Gym and personal trainer,Siłownia i trener,1.69,5.81,18990,4
+Wroclaw,Divorce lawyer,"Adwokat, rozwód",7.6,12.36,410,4
+Wroclaw,Criminal defence lawyer,Adwokat karny,6.84,50.36,10,1
+Wroclaw,Dental implants,Implanty zębów,1.71,5.34,1310,4
+Wroclaw,Orthodontist,Ortodonta,1.54,5.13,3280,5
+Wroclaw,Dentist,Stomatolog,1.7,9.41,10420,5
+Wroclaw,Aesthetic medicine,Medycyna estetyczna,0.99,2.64,1920,4
+Wroclaw,Psychologist and psychotherapy,Psycholog i psychoterapia,2.57,8.99,3010,5
+Wroclaw,Physiotherapy,Fizjoterapia,1.19,3.34,3060,4
+Wroclaw,Laser eye surgery,Laserowa korekcja wzroku,1.36,4.89,790,4
+Wroclaw,Vet,Weterynarz,0.99,3.83,10160,2
+Wroclaw,Plumber,Hydraulik,1.63,5.05,1300,4
+Wroclaw,Electrician,Elektryk,1.95,8.12,1550,3
+Wroclaw,Roofer,Dekarz,1.65,6.48,810,4
+Wroclaw,Windows and doors,Okna i drzwi,0.91,3.83,2850,5
+Wroclaw,Heat pumps,Pompy ciepła,1.22,3.28,2790,4
+Wroclaw,Solar panels,Fotowoltaika,1.58,4.0,5920,5
+Wroclaw,Air conditioning,Klimatyzacja,1.62,4.45,3340,4
+Wroclaw,Home renovation,Wykończenie wnętrz,2.29,8.12,560,5
+Wroclaw,Fitted kitchens,Kuchnie na wymiar,1.6,4.79,2210,4
+Wroclaw,Removals,Przeprowadzki,2.17,9.08,630,4
+Wroclaw,Cleaning company,Firma sprzątająca,2.24,10.12,750,5
+Wroclaw,Locksmith,Ślusarz,4.91,8.6,760,4
+Wroclaw,Car detailing,Auto detailing,0.84,3.41,1170,5
+Wroclaw,Car mechanic,Mechanik,1.7,5.11,8510,5
+Wroclaw,Car rental,Wynajem samochodów,1.63,6.61,2950,4
+Wroclaw,Roadside assistance,Pomoc drogowa,5.26,29.21,1710,3
+Wroclaw,Car buying service,Skup aut,3.39,7.33,1140,4
+Wroclaw,Accounting firm,Biuro rachunkowe,9.75,65.49,2590,5
+Wroclaw,Estate agent,Biuro nieruchomości,4.99,21.02,1070,5
+Wroclaw,English course,Kurs angielskiego,4.66,22.04,650,4
+Wroclaw,Driving school,Prawo jazdy,0.88,2.15,1860,3
+Wroclaw,Translation services,Tłumaczenia,4.58,15.34,640,4
+Wroclaw,Staffing agency,Agencja pracy,1.55,10.4,710,3
+Wroclaw,Wedding venue,Sala weselna,1.14,4.37,5440,4
+Wroclaw,Wedding photographer,Fotograf ślubny,1.24,5.41,160,3
+Wroclaw,Meal delivery diet,Catering dietetyczny,4.09,14.11,970,3
+Wroclaw,Gym and personal trainer,Siłownia i trener,2.02,12.47,13010,4
+Poznan,Divorce lawyer,"Adwokat, rozwód",3.24,14.37,340,3
+Poznan,Dental implants,Implanty zębów,1.59,5.89,820,5
+Poznan,Orthodontist,Ortodonta,1.26,4.52,2440,5
+Poznan,Dentist,Stomatolog,1.34,4.77,8630,5
+Poznan,Aesthetic medicine,Medycyna estetyczna,0.8,3.76,1800,4
+Poznan,Psychologist and psychotherapy,Psycholog i psychoterapia,2.37,8.88,2500,5
+Poznan,Physiotherapy,Fizjoterapia,1.43,4.39,2240,4
+Poznan,Laser eye surgery,Laserowa korekcja wzroku,0.94,2.47,650,4
+Poznan,Vet,Weterynarz,2.49,8.09,8310,2
+Poznan,Plumber,Hydraulik,1.58,4.26,930,5
+Poznan,Electrician,Elektryk,1.37,5.3,920,3
+Poznan,Roofer,Dekarz,1.49,2.76,690,3
+Poznan,Windows and doors,Okna i drzwi,1.55,3.46,2260,5
+Poznan,Heat pumps,Pompy ciepła,1.25,3.34,2210,4
+Poznan,Solar panels,Fotowoltaika,1.09,3.55,5610,5
+Poznan,Air conditioning,Klimatyzacja,0.94,2.86,2910,4
+Poznan,Home renovation,Wykończenie wnętrz,3.08,10.23,440,5
+Poznan,Fitted kitchens,Kuchnie na wymiar,1.59,5.94,1670,4
+Poznan,Removals,Przeprowadzki,1.87,7.55,390,4
+Poznan,Cleaning company,Firma sprzątająca,1.54,5.31,830,5
+Poznan,Locksmith,Ślusarz,3.03,13.56,650,4
+Poznan,Car detailing,Auto detailing,0.78,3.69,890,5
+Poznan,Car mechanic,Mechanik,1.7,6.85,7030,5
+Poznan,Car rental,Wynajem samochodów,1.57,6.37,2470,4
+Poznan,Roadside assistance,Pomoc drogowa,4.72,16.88,1320,3
+Poznan,Car buying service,Skup aut,2.52,9.66,670,4
+Poznan,Accounting firm,Biuro rachunkowe,8.55,42.39,1820,5
+Poznan,Estate agent,Biuro nieruchomości,3.48,11.18,1150,5
+Poznan,English course,Kurs angielskiego,5.48,21.09,640,4
+Poznan,Driving school,Prawo jazdy,1.1,2.23,1100,3
+Poznan,Translation services,Tłumaczenia,4.46,19.16,420,4
+Poznan,Staffing agency,Agencja pracy,1.57,5.28,510,3
+Poznan,Wedding venue,Sala weselna,1.24,4.23,4170,4
+Poznan,Wedding photographer,Fotograf ślubny,1.25,4.77,70,3
+Poznan,Meal delivery diet,Catering dietetyczny,2.57,15.25,880,3
+Poznan,Gym and personal trainer,Siłownia i trener,1.14,4.79,10360,4
+Gdansk,Divorce lawyer,"Adwokat, rozwód",6.99,30.31,270,3
+Gdansk,Dental implants,Implanty zębów,2.77,13.12,660,4
+Gdansk,Orthodontist,Ortodonta,1.02,4.62,3760,5
+Gdansk,Dentist,Stomatolog,2.39,5.8,6380,5
+Gdansk,Aesthetic medicine,Medycyna estetyczna,0.99,4.1,1170,3
+Gdansk,Psychologist and psychotherapy,Psycholog i psychoterapia,2.31,8.57,1670,5
+Gdansk,Physiotherapy,Fizjoterapia,1.74,5.2,1690,4
+Gdansk,Laser eye surgery,Laserowa korekcja wzroku,1.01,3.72,640,4
+Gdansk,Vet,Weterynarz,1.31,7.19,6980,3
+Gdansk,Plumber,Hydraulik,2.56,9.15,940,5
+Gdansk,Electrician,Elektryk,3.08,26.4,940,4
+Gdansk,Roofer,Dekarz,3.5,12.82,510,4
+Gdansk,Windows and doors,Okna i drzwi,1.2,4.08,1940,5
+Gdansk,Heat pumps,Pompy ciepła,1.18,2.98,1850,4
+Gdansk,Solar panels,Fotowoltaika,1.13,3.72,3930,5
+Gdansk,Air conditioning,Klimatyzacja,1.05,6.68,1770,4
+Gdansk,Home renovation,Wykończenie wnętrz,6.15,14.99,350,5
+Gdansk,Fitted kitchens,Kuchnie na wymiar,1.26,4.98,1260,4
+Gdansk,Removals,Przeprowadzki,4.01,10.5,420,4
+Gdansk,Cleaning company,Firma sprzątająca,2.9,6.54,550,5
+Gdansk,Locksmith,Ślusarz,3.76,18.68,420,4
+Gdansk,Car detailing,Auto detailing,1.07,3.61,710,5
+Gdansk,Car mechanic,Mechanik,2.04,8.05,5480,5
+Gdansk,Car rental,Wynajem samochodów,2.04,7.71,2180,4
+Gdansk,Roadside assistance,Pomoc drogowa,5.01,20.33,1140,4
+Gdansk,Car buying service,Skup aut,4.16,10.42,680,4
+Gdansk,Accounting firm,Biuro rachunkowe,8.92,51.81,1270,4
+Gdansk,Estate agent,Biuro nieruchomości,4.09,13.05,700,5
+Gdansk,English course,Kurs angielskiego,5.28,22.95,400,4
+Gdansk,Driving school,Prawo jazdy,1.0,2.57,950,3
+Gdansk,Translation services,Tłumaczenia,4.85,16.08,460,4
+Gdansk,Staffing agency,Agencja pracy,1.18,3.61,320,2
+Gdansk,Wedding venue,Sala weselna,0.94,2.61,2770,3
+Gdansk,Wedding photographer,Fotograf ślubny,1.17,6.28,70,3
+Gdansk,Meal delivery diet,Catering dietetyczny,3.37,16.52,660,4
+Gdansk,Gym and personal trainer,Siłownia i trener,1.21,6.6,8580,4
+Lodz,Divorce lawyer,"Adwokat, rozwód",2.5,17.96,270,3
+Lodz,Criminal defence lawyer,Adwokat karny,18.77,58.77,10,1
+Lodz,Dental implants,Implanty zębów,1.28,4.1,730,4
+Lodz,Orthodontist,Ortodonta,1.73,4.83,1580,5
+Lodz,Dentist,Stomatolog,1.96,5.3,6180,5
+Lodz,Aesthetic medicine,Medycyna estetyczna,0.81,3.73,1350,4
+Lodz,Psychologist and psychotherapy,Psycholog i psychoterapia,2.76,8.3,1520,5
+Lodz,Physiotherapy,Fizjoterapia,1.15,6.16,1270,4
+Lodz,Laser eye surgery,Laserowa korekcja wzroku,0.81,2.51,530,4
+Lodz,Vet,Weterynarz,0.46,3.81,5400,1
+Lodz,Plumber,Hydraulik,1.61,12.83,1300,5
+Lodz,Electrician,Elektryk,1.27,3.98,640,3
+Lodz,Roofer,Dekarz,2.47,7.11,470,4
+Lodz,Windows and doors,Okna i drzwi,0.99,2.78,1980,5
+Lodz,Heat pumps,Pompy ciepła,1.67,5.4,1890,4
+Lodz,Solar panels,Fotowoltaika,1.67,3.48,4110,5
+Lodz,Air conditioning,Klimatyzacja,0.98,4.37,2530,3
+Lodz,Home renovation,Wykończenie wnętrz,2.74,11.87,280,4
+Lodz,Fitted kitchens,Kuchnie na wymiar,0.72,3.99,1120,4
+Lodz,Removals,Przeprowadzki,2.26,12.31,290,4
+Lodz,Cleaning company,Firma sprzątająca,1.92,6.49,590,5
+Lodz,Locksmith,Ślusarz,2.63,18.59,330,2
+Lodz,Car detailing,Auto detailing,0.62,2.81,660,5
+Lodz,Car mechanic,Mechanik,1.09,4.5,4160,4
+Lodz,Car rental,Wynajem samochodów,1.43,6.13,1780,4
+Lodz,Roadside assistance,Pomoc drogowa,14.51,46.4,850,3
+Lodz,Car buying service,Skup aut,3.09,7.42,520,4
+Lodz,Accounting firm,Biuro rachunkowe,5.79,48.46,1230,4
+Lodz,Estate agent,Biuro nieruchomości,2.82,12.48,480,5
+Lodz,English course,Kurs angielskiego,3.97,18.23,420,4
+Lodz,Driving school,Prawo jazdy,1.04,1.65,740,3
+Lodz,Translation services,Tłumaczenia,4.22,17.34,400,4
+Lodz,Staffing agency,Agencja pracy,1.25,5.14,460,2
+Lodz,Wedding venue,Sala weselna,1.62,4.53,3570,4
+Lodz,Wedding photographer,Fotograf ślubny,1.46,3.45,60,2
+Lodz,Meal delivery diet,Catering dietetyczny,2.86,13.55,520,2
+Lodz,Gym and personal trainer,Siłownia i trener,0.93,4.97,7040,4

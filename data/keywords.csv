@@ -1,0 +1,1126 @@
+area,group,industry_en,industry_pl,keyword,avg_monthly_searches,low_bid_pln,high_bid_pln,competition
+Poland,Law,Divorce lawyer,"Adwokat, rozwód",adwokat rozwód,1900,2.45,14.35,MEDIUM
+Poland,Law,Divorce lawyer,"Adwokat, rozwód",adwokat od rozwodów,390,3.56,13.77,MEDIUM
+Poland,Law,Divorce lawyer,"Adwokat, rozwód",prawnik rozwód,260,4.84,17.94,MEDIUM
+Poland,Law,Divorce lawyer,"Adwokat, rozwód",kancelaria rozwodowa,110,3.93,15.37,MEDIUM
+Poland,Law,Divorce lawyer,"Adwokat, rozwód",pozew o rozwód,6600,0.89,3.18,MEDIUM
+Poland,Law,Criminal defence lawyer,Adwokat karny,adwokat karny,210,6.67,28.67,MEDIUM
+Poland,Law,Criminal defence lawyer,Adwokat karny,obrońca w sprawach karnych,50,1.93,25.41,MEDIUM
+Poland,Law,Criminal defence lawyer,Adwokat karny,prawnik karny,30,6.07,19.84,MEDIUM
+Poland,Law,Swiss franc mortgage claims,Frankowicze,frankowicze,18100,3.12,10.71,LOW
+Poland,Law,Swiss franc mortgage claims,Frankowicze,kredyt frankowy,390,10.5,31.24,MEDIUM
+Poland,Law,Swiss franc mortgage claims,Frankowicze,unieważnienie kredytu frankowego,140,9.28,40.04,HIGH
+Poland,Law,Swiss franc mortgage claims,Frankowicze,kancelaria frankowa,320,20.73,67.17,HIGH
+Poland,Law,Swiss franc mortgage claims,Frankowicze,pozew frankowy,210,4.9,31.08,MEDIUM
+Poland,Law,Injury and accident compensation,Odszkodowania,odszkodowanie,9900,4.68,19.59,LOW
+Poland,Law,Injury and accident compensation,Odszkodowania,odszkodowanie za wypadek,170,2.01,9.24,MEDIUM
+Poland,Law,Injury and accident compensation,Odszkodowania,odszkodowanie z oc sprawcy,390,2.65,16.97,MEDIUM
+Poland,Law,Injury and accident compensation,Odszkodowania,kancelaria odszkodowawcza,590,4.53,16.46,MEDIUM
+Poland,Law,Personal bankruptcy,Upadłość konsumencka,upadłość konsumencka,33100,1.1,7.03,MEDIUM
+Poland,Law,Personal bankruptcy,Upadłość konsumencka,upadłość konsumencka wniosek,260,1.75,6.35,MEDIUM
+Poland,Law,Personal bankruptcy,Upadłość konsumencka,ogłoszenie upadłości konsumenckiej,720,1.11,5.99,MEDIUM
+Poland,Law,Personal bankruptcy,Upadłość konsumencka,oddłużanie,880,6.99,31.1,HIGH
+Poland,Health and beauty,Dental implants,Implanty zębów,implanty zębów,6600,1.51,7.89,MEDIUM
+Poland,Health and beauty,Dental implants,Implanty zębów,implanty zębów cena,9900,1.06,4.49,MEDIUM
+Poland,Health and beauty,Dental implants,Implanty zębów,implant zęba,4400,1.51,6.0,MEDIUM
+Poland,Health and beauty,Dental implants,Implanty zębów,implanty stomatologiczne,390,1.61,8.56,MEDIUM
+Poland,Health and beauty,Dental implants,Implanty zębów,implanty all on 4,260,2.34,15.88,MEDIUM
+Poland,Health and beauty,Orthodontist,Ortodonta,ortodonta,22200,2.1,11.05,LOW
+Poland,Health and beauty,Orthodontist,Ortodonta,aparat na zęby,9900,0.81,4.19,LOW
+Poland,Health and beauty,Orthodontist,Ortodonta,aparat ortodontyczny cena,2400,0.94,2.93,LOW
+Poland,Health and beauty,Orthodontist,Ortodonta,nakładki na zęby,12100,1.1,4.68,HIGH
+Poland,Health and beauty,Orthodontist,Ortodonta,invisalign,14800,4.53,46.33,MEDIUM
+Poland,Health and beauty,Dentist,Stomatolog,stomatolog,74000,1.97,8.37,LOW
+Poland,Health and beauty,Dentist,Stomatolog,dentysta,74000,2.0,8.55,LOW
+Poland,Health and beauty,Dentist,Stomatolog,dentysta prywatnie,590,1.48,5.74,MEDIUM
+Poland,Health and beauty,Dentist,Stomatolog,leczenie kanałowe,12100,0.55,6.87,LOW
+Poland,Health and beauty,Dentist,Stomatolog,wybielanie zębów,18100,1.03,6.48,HIGH
+Poland,Health and beauty,Aesthetic medicine,Medycyna estetyczna,medycyna estetyczna,8100,1.56,6.16,LOW
+Poland,Health and beauty,Aesthetic medicine,Medycyna estetyczna,kwas hialuronowy usta,880,0.84,4.23,HIGH
+Poland,Health and beauty,Aesthetic medicine,Medycyna estetyczna,mezoterapia igłowa,22200,0.94,3.14,HIGH
+Poland,Health and beauty,Aesthetic medicine,Medycyna estetyczna,lifting twarzy,8100,0.7,2.66,HIGH
+Poland,Health and beauty,Psychologist and psychotherapy,Psycholog i psychoterapia,psycholog,27100,2.1,8.09,MEDIUM
+Poland,Health and beauty,Psychologist and psychotherapy,Psycholog i psychoterapia,psychoterapeuta,6600,2.0,8.53,LOW
+Poland,Health and beauty,Psychologist and psychotherapy,Psycholog i psychoterapia,psychoterapia,9900,2.66,10.96,MEDIUM
+Poland,Health and beauty,Psychologist and psychotherapy,Psycholog i psychoterapia,psycholog online,5400,8.14,19.57,HIGH
+Poland,Health and beauty,Psychologist and psychotherapy,Psycholog i psychoterapia,terapia par,1900,2.06,8.02,MEDIUM
+Poland,Health and beauty,Physiotherapy,Fizjoterapia,fizjoterapeuta,22200,1.5,5.27,LOW
+Poland,Health and beauty,Physiotherapy,Fizjoterapia,fizjoterapia,27100,1.39,4.54,LOW
+Poland,Health and beauty,Physiotherapy,Fizjoterapia,rehabilitacja kręgosłupa,880,0.88,2.94,MEDIUM
+Poland,Health and beauty,Physiotherapy,Fizjoterapia,masaż leczniczy,1900,1.27,4.2,MEDIUM
+Poland,Health and beauty,Laser eye surgery,Laserowa korekcja wzroku,laserowa korekcja wzroku,8100,2.06,13.81,MEDIUM
+Poland,Health and beauty,Laser eye surgery,Laserowa korekcja wzroku,laserowa korekcja wzroku cena,4400,0.75,2.87,MEDIUM
+Poland,Health and beauty,Laser eye surgery,Laserowa korekcja wzroku,operacja zaćmy,2900,0.64,4.2,MEDIUM
+Poland,Health and beauty,Laser eye surgery,Laserowa korekcja wzroku,okulista prywatnie,1600,1.13,4.07,LOW
+Poland,Health and beauty,Hair transplant,Przeszczep włosów,przeszczep włosów,9900,2.08,8.35,MEDIUM
+Poland,Health and beauty,Hair transplant,Przeszczep włosów,przeszczep włosów cena,4400,1.19,6.49,MEDIUM
+Poland,Health and beauty,Hair transplant,Przeszczep włosów,przeszczep włosów fue,210,2.36,9.21,MEDIUM
+Poland,Health and beauty,Hair transplant,Przeszczep włosów,łysienie leczenie,30,1.18,3.91,HIGH
+Poland,Health and beauty,Vet,Weterynarz,weterynarz,201000,0.91,5.42,LOW
+Poland,Health and beauty,Vet,Weterynarz,weterynarz całodobowy,8100,0.7,2.88,LOW
+Poland,Health and beauty,Vet,Weterynarz,klinika weterynaryjna,5400,1.17,4.83,LOW
+Poland,Home and renovation,Plumber,Hydraulik,hydraulik,22200,1.59,7.42,LOW
+Poland,Home and renovation,Plumber,Hydraulik,pogotowie hydrauliczne,2400,1.74,8.48,MEDIUM
+Poland,Home and renovation,Plumber,Hydraulik,hydraulik 24h,210,1.51,8.24,MEDIUM
+Poland,Home and renovation,Plumber,Hydraulik,udrażnianie kanalizacji,720,1.95,11.2,HIGH
+Poland,Home and renovation,Plumber,Hydraulik,usługi hydrauliczne,3600,1.03,6.75,LOW
+Poland,Home and renovation,Electrician,Elektryk,elektryk,22200,1.59,7.5,LOW
+Poland,Home and renovation,Electrician,Elektryk,usługi elektryczne,3600,1.27,7.11,LOW
+Poland,Home and renovation,Electrician,Elektryk,pogotowie elektryczne,2400,1.91,11.67,MEDIUM
+Poland,Home and renovation,Electrician,Elektryk,instalacja elektryczna w domu,1300,1.57,18.89,LOW
+Poland,Home and renovation,Roofer,Dekarz,dekarz,12100,1.48,5.73,LOW
+Poland,Home and renovation,Roofer,Dekarz,naprawa dachu,1000,2.26,11.31,MEDIUM
+Poland,Home and renovation,Roofer,Dekarz,usługi dekarskie,2900,1.46,6.53,LOW
+Poland,Home and renovation,Roofer,Dekarz,remont dachu,1000,2.25,9.21,MEDIUM
+Poland,Home and renovation,Roofer,Dekarz,krycie dachu,110,1.09,4.64,MEDIUM
+Poland,Home and renovation,Windows and doors,Okna i drzwi,okna pcv,4400,1.19,5.13,HIGH
+Poland,Home and renovation,Windows and doors,Okna i drzwi,okna pcv cena,590,0.52,2.32,HIGH
+Poland,Home and renovation,Windows and doors,Okna i drzwi,wymiana okien,1900,1.49,5.28,MEDIUM
+Poland,Home and renovation,Windows and doors,Okna i drzwi,drzwi zewnętrzne,60500,0.44,2.0,HIGH
+Poland,Home and renovation,Windows and doors,Okna i drzwi,okna drewniane,2900,1.03,5.28,HIGH
+Poland,Home and renovation,Heat pumps,Pompy ciepła,pompa ciepła,49500,1.21,4.03,HIGH
+Poland,Home and renovation,Heat pumps,Pompy ciepła,pompa ciepła cena,4400,0.68,2.22,HIGH
+Poland,Home and renovation,Heat pumps,Pompy ciepła,montaż pompy ciepła,1900,2.37,9.96,MEDIUM
+Poland,Home and renovation,Heat pumps,Pompy ciepła,pompa ciepła powietrze woda,2400,1.19,3.27,HIGH
+Poland,Home and renovation,Solar panels,Fotowoltaika,fotowoltaika,74000,2.51,14.44,MEDIUM
+Poland,Home and renovation,Solar panels,Fotowoltaika,panele fotowoltaiczne,27100,0.3,2.88,HIGH
+Poland,Home and renovation,Solar panels,Fotowoltaika,fotowoltaika cena,720,1.18,3.25,HIGH
+Poland,Home and renovation,Solar panels,Fotowoltaika,magazyn energii,33100,0.76,3.54,HIGH
+Poland,Home and renovation,Solar panels,Fotowoltaika,instalacja fotowoltaiczna,2900,1.74,5.62,HIGH
+Poland,Home and renovation,Air conditioning,Klimatyzacja,klimatyzacja,49500,0.67,4.51,HIGH
+Poland,Home and renovation,Air conditioning,Klimatyzacja,klimatyzacja do domu,22200,0.92,3.91,HIGH
+Poland,Home and renovation,Air conditioning,Klimatyzacja,montaż klimatyzacji,8100,2.37,10.0,MEDIUM
+Poland,Home and renovation,Air conditioning,Klimatyzacja,klimatyzacja cena z montażem,720,1.26,4.66,HIGH
+Poland,Home and renovation,Home renovation,Wykończenie wnętrz,wykończenie mieszkania,2400,2.96,17.14,MEDIUM
+Poland,Home and renovation,Home renovation,Wykończenie wnętrz,remont mieszkania,1900,2.29,10.53,LOW
+Poland,Home and renovation,Home renovation,Wykończenie wnętrz,wykończenie wnętrz,1300,2.83,14.85,MEDIUM
+Poland,Home and renovation,Home renovation,Wykończenie wnętrz,firma remontowa,1600,2.1,8.71,LOW
+Poland,Home and renovation,Home renovation,Wykończenie wnętrz,remont łazienki,4400,1.08,4.4,MEDIUM
+Poland,Home and renovation,Fitted kitchens,Kuchnie na wymiar,kuchnie na wymiar,8100,1.1,4.37,HIGH
+Poland,Home and renovation,Fitted kitchens,Kuchnie na wymiar,meble kuchenne na wymiar,4400,0.96,4.02,HIGH
+Poland,Home and renovation,Fitted kitchens,Kuchnie na wymiar,meble na wymiar,22200,0.88,4.59,HIGH
+Poland,Home and renovation,Fitted kitchens,Kuchnie na wymiar,szafy na wymiar,12100,0.74,3.43,HIGH
+Poland,Home and renovation,Removals,Przeprowadzki,przeprowadzki,6600,2.71,19.25,MEDIUM
+Poland,Home and renovation,Removals,Przeprowadzki,firma przeprowadzkowa,1900,2.13,13.91,MEDIUM
+Poland,Home and renovation,Removals,Przeprowadzki,przeprowadzki cennik,210,1.26,6.37,MEDIUM
+Poland,Home and renovation,Removals,Przeprowadzki,transport mebli,1000,2.03,8.55,MEDIUM
+Poland,Home and renovation,Cleaning company,Firma sprzątająca,firma sprzątająca,5400,1.6,9.38,LOW
+Poland,Home and renovation,Cleaning company,Firma sprzątająca,sprzątanie biur,1900,2.78,29.49,LOW
+Poland,Home and renovation,Cleaning company,Firma sprzątająca,sprzątanie mieszkań,2400,1.15,7.53,MEDIUM
+Poland,Home and renovation,Cleaning company,Firma sprzątająca,mycie okien,3600,0.73,5.32,HIGH
+Poland,Home and renovation,Cleaning company,Firma sprzątająca,pranie tapicerki,4400,1.93,8.73,MEDIUM
+Poland,Home and renovation,Locksmith,Ślusarz,ślusarz,9900,2.57,16.01,LOW
+Poland,Home and renovation,Locksmith,Ślusarz,pogotowie ślusarskie,1300,2.6,19.71,LOW
+Poland,Home and renovation,Locksmith,Ślusarz,otwieranie drzwi,880,1.6,19.69,LOW
+Poland,Home and renovation,Locksmith,Ślusarz,awaryjne otwieranie zamków,720,2.44,20.37,MEDIUM
+Poland,Automotive,Car detailing,Auto detailing,auto detailing,8100,1.32,4.61,LOW
+Poland,Automotive,Car detailing,Auto detailing,detailing samochodowy,2400,1.15,3.67,MEDIUM
+Poland,Automotive,Car detailing,Auto detailing,powłoka ceramiczna,5400,0.8,3.93,HIGH
+Poland,Automotive,Car detailing,Auto detailing,folia ppf,6600,0.76,3.42,HIGH
+Poland,Automotive,Car detailing,Auto detailing,korekta lakieru,1300,1.07,2.91,MEDIUM
+Poland,Automotive,Car mechanic,Mechanik,mechanik,74000,1.46,5.02,LOW
+Poland,Automotive,Car mechanic,Mechanik,warsztat samochodowy,60500,1.79,6.98,LOW
+Poland,Automotive,Car mechanic,Mechanik,serwis samochodowy,18100,1.9,7.09,LOW
+Poland,Automotive,Car mechanic,Mechanik,wymiana rozrządu,3600,1.98,7.56,LOW
+Poland,Automotive,Car mechanic,Mechanik,naprawa skrzyni biegów,2900,1.43,5.23,MEDIUM
+Poland,Automotive,Car rental,Wynajem samochodów,wynajem samochodów,12100,1.47,6.54,MEDIUM
+Poland,Automotive,Car rental,Wynajem samochodów,wypożyczalnia samochodów,27100,1.18,5.01,MEDIUM
+Poland,Automotive,Car rental,Wynajem samochodów,wynajem aut,8100,1.71,6.88,HIGH
+Poland,Automotive,Car rental,Wynajem samochodów,wynajem długoterminowy,14800,1.44,6.85,HIGH
+Poland,Automotive,Roadside assistance,Pomoc drogowa,pomoc drogowa,33100,4.31,31.32,MEDIUM
+Poland,Automotive,Roadside assistance,Pomoc drogowa,laweta,14800,3.19,20.21,MEDIUM
+Poland,Automotive,Roadside assistance,Pomoc drogowa,holowanie,2900,5.3,42.07,LOW
+Poland,Automotive,Roadside assistance,Pomoc drogowa,pomoc drogowa 24h,1000,3.18,31.02,LOW
+Poland,Automotive,Car buying service,Skup aut,skup aut,14800,2.87,9.1,MEDIUM
+Poland,Automotive,Car buying service,Skup aut,skup samochodów,6600,2.7,8.63,MEDIUM
+Poland,Automotive,Car buying service,Skup aut,skup aut za gotówkę,1300,2.35,9.43,MEDIUM
+Poland,Automotive,Car buying service,Skup aut,skup aut uszkodzonych,1300,2.65,7.06,MEDIUM
+Poland,Finance,Car liability insurance,Ubezpieczenie OC,ubezpieczenie oc,14800,10.22,28.76,MEDIUM
+Poland,Finance,Car liability insurance,Ubezpieczenie OC,oc samochodu,5400,9.98,26.84,HIGH
+Poland,Finance,Car liability insurance,Ubezpieczenie OC,kalkulator oc,18100,9.87,22.76,HIGH
+Poland,Finance,Car liability insurance,Ubezpieczenie OC,najtańsze oc,2900,12.46,31.29,HIGH
+Poland,Finance,Car liability insurance,Ubezpieczenie OC,ubezpieczenie samochodu,40500,10.39,28.44,HIGH
+Poland,Finance,Accounting firm,Biuro rachunkowe,biuro rachunkowe,27100,7.17,79.01,LOW
+Poland,Finance,Accounting firm,Biuro rachunkowe,księgowość online,2900,13.53,145.0,MEDIUM
+Poland,Finance,Accounting firm,Biuro rachunkowe,księgowa,12100,4.19,22.66,LOW
+Poland,Finance,Accounting firm,Biuro rachunkowe,usługi księgowe,2400,6.38,28.49,LOW
+Poland,Finance,Accounting firm,Biuro rachunkowe,księgowość dla firm,390,9.94,135.49,LOW
+Poland,Finance,Mortgage,Kredyt hipoteczny,kredyt hipoteczny,40500,1.08,6.38,HIGH
+Poland,Finance,Mortgage,Kredyt hipoteczny,doradca kredytowy,9900,7.6,34.83,MEDIUM
+Poland,Finance,Mortgage,Kredyt hipoteczny,kredyt mieszkaniowy,1900,1.36,5.85,HIGH
+Poland,Finance,Mortgage,Kredyt hipoteczny,kalkulator kredytu hipotecznego,90500,0.23,1.68,HIGH
+Poland,Finance,Mortgage,Kredyt hipoteczny,refinansowanie kredytu,2400,2.57,8.33,HIGH
+Poland,Finance,Loans,Pożyczki,pożyczka,27100,11.4,33.4,HIGH
+Poland,Finance,Loans,Pożyczki,pożyczka online,8100,13.6,42.45,HIGH
+Poland,Finance,Loans,Pożyczki,chwilówka,14800,8.13,25.03,HIGH
+Poland,Finance,Loans,Pożyczki,pożyczka na raty,18100,15.72,50.72,HIGH
+Poland,Finance,Loans,Pożyczki,kredyt gotówkowy,40500,4.49,28.48,HIGH
+Poland,Finance,Estate agent,Biuro nieruchomości,biuro nieruchomości,22200,2.85,11.86,LOW
+Poland,Finance,Estate agent,Biuro nieruchomości,sprzedaż mieszkania,5400,0.25,6.08,MEDIUM
+Poland,Finance,Estate agent,Biuro nieruchomości,skup mieszkań,720,21.5,96.68,MEDIUM
+Poland,Finance,Estate agent,Biuro nieruchomości,skup nieruchomości,1900,11.61,54.37,HIGH
+Poland,Finance,Estate agent,Biuro nieruchomości,wycena mieszkania,1300,2.64,11.0,HIGH
+Poland,Education,English course,Kurs angielskiego,kurs angielskiego,2400,4.12,18.66,HIGH
+Poland,Education,English course,Kurs angielskiego,szkoła językowa,5400,4.89,23.02,LOW
+Poland,Education,English course,Kurs angielskiego,angielski online,3600,9.23,51.66,HIGH
+Poland,Education,English course,Kurs angielskiego,korepetycje z angielskiego,1300,3.33,21.23,HIGH
+Poland,Education,Driving school,Prawo jazdy,szkoła jazdy,18100,1.25,3.9,LOW
+Poland,Education,Driving school,Prawo jazdy,kurs prawa jazdy,5400,0.75,1.97,MEDIUM
+Poland,Education,Driving school,Prawo jazdy,kurs prawa jazdy cena,1600,0.74,1.54,MEDIUM
+Poland,Education,Programming course,Kurs programowania,kurs programowania,880,1.6,10.57,HIGH
+Poland,Education,Programming course,Kurs programowania,bootcamp programowania,50,2.18,10.06,HIGH
+Poland,Education,Programming course,Kurs programowania,kurs python,720,2.44,9.24,HIGH
+Poland,Education,Programming course,Kurs programowania,kurs testera oprogramowania,210,3.21,10.93,HIGH
+Poland,Online stores,Furniture,Meble,narożnik,18100,0.59,2.88,HIGH
+Poland,Online stores,Furniture,Meble,stół do jadalni,22200,0.44,1.87,HIGH
+Poland,Online stores,Furniture,Meble,sofa,27100,0.65,2.98,HIGH
+Poland,Online stores,Furniture,Meble,meble do salonu,40500,0.3,1.52,HIGH
+Poland,Online stores,Furniture,Meble,narożnik z funkcją spania,74000,0.59,3.3,HIGH
+Poland,Online stores,Mattresses,Materace,materac,33100,2.84,8.5,HIGH
+Poland,Online stores,Mattresses,Materace,materac 160x200,49500,1.38,5.7,HIGH
+Poland,Online stores,Mattresses,Materace,materac kieszeniowy,2400,1.58,5.95,HIGH
+Poland,Online stores,Mattresses,Materace,materac piankowy,2400,1.04,3.67,HIGH
+Poland,Online stores,Running shoes,Buty do biegania,buty do biegania,60500,0.41,1.2,HIGH
+Poland,Online stores,Running shoes,Buty do biegania,buty do biegania męskie,18100,0.43,1.28,HIGH
+Poland,Online stores,Running shoes,Buty do biegania,buty do biegania damskie,27100,0.37,1.14,HIGH
+Poland,Online stores,Running shoes,Buty do biegania,buty trailowe,2900,0.42,1.37,HIGH
+Poland,Online stores,Electric bikes,Rowery elektryczne,rower elektryczny,135000,0.23,1.52,HIGH
+Poland,Online stores,Electric bikes,Rowery elektryczne,rowery elektryczne,33100,0.23,1.23,HIGH
+Poland,Online stores,Electric bikes,Rowery elektryczne,rower elektryczny trekkingowy,1300,0.23,1.42,HIGH
+Poland,Online stores,Electric bikes,Rowery elektryczne,rower elektryczny miejski,1000,0.38,1.85,HIGH
+Poland,Online stores,Perfume,Perfumy,perfumy,90500,0.72,3.71,HIGH
+Poland,Online stores,Perfume,Perfumy,perfumy damskie,60500,0.57,3.11,HIGH
+Poland,Online stores,Perfume,Perfumy,perfumy męskie,60500,0.57,2.24,HIGH
+Poland,Online stores,Perfume,Perfumy,perfumeria internetowa,320,0.76,3.0,HIGH
+Poland,Online stores,Dog food,Karma dla psa,karma dla psa,33100,1.85,44.02,HIGH
+Poland,Online stores,Dog food,Karma dla psa,sucha karma dla psa,5400,0.94,10.99,HIGH
+Poland,Online stores,Dog food,Karma dla psa,karma dla kota,18100,1.38,4.96,HIGH
+Poland,Online stores,Dog food,Karma dla psa,mokra karma dla psa,5400,1.74,85.32,HIGH
+Poland,Online stores,3D printers,Drukarki 3D,drukarka 3d,110000,0.18,1.15,HIGH
+Poland,Online stores,3D printers,Drukarki 3D,drukarki 3d,110000,0.18,1.15,HIGH
+Poland,Online stores,3D printers,Drukarki 3D,filament,8100,0.49,2.4,HIGH
+Poland,Online stores,3D printers,Drukarki 3D,bambu lab,33100,0.22,1.15,HIGH
+Poland,Online stores,3D printers,Drukarki 3D,drukarka 3d cena,5400,0.16,0.78,HIGH
+Poland,Business services,Hosting and servers,Hosting i serwery,hosting,6600,4.35,16.03,HIGH
+Poland,Business services,Hosting and servers,Hosting i serwery,serwer vps,1300,3.28,22.74,HIGH
+Poland,Business services,Hosting and servers,Hosting i serwery,serwer dedykowany,880,5.24,33.1,HIGH
+Poland,Business services,Hosting and servers,Hosting i serwery,hosting stron,590,5.22,19.43,HIGH
+Poland,Business services,Hosting and servers,Hosting i serwery,vps,8100,3.22,14.93,HIGH
+Poland,Business services,Invoicing and CRM software,Program do faktur i CRM,program do faktur,4400,6.41,40.3,HIGH
+Poland,Business services,Invoicing and CRM software,Program do faktur i CRM,system crm,3600,4.18,24.04,MEDIUM
+Poland,Business services,Invoicing and CRM software,Program do faktur i CRM,program do fakturowania,4400,6.41,40.3,HIGH
+Poland,Business services,Invoicing and CRM software,Program do faktur i CRM,crm dla małej firmy,260,17.7,82.45,HIGH
+Poland,Business services,Translation services,Tłumaczenia,biuro tłumaczeń,3600,5.94,32.4,LOW
+Poland,Business services,Translation services,Tłumaczenia,tłumacz przysięgły,6600,3.74,15.92,MEDIUM
+Poland,Business services,Translation services,Tłumaczenia,tłumaczenia przysięgłe,1900,5.36,21.43,MEDIUM
+Poland,Business services,Translation services,Tłumaczenia,tłumaczenie dokumentów,1000,2.93,15.07,HIGH
+Poland,Business services,Staffing agency,Agencja pracy,agencja pracy,6600,1.33,4.8,MEDIUM
+Poland,Business services,Staffing agency,Agencja pracy,agencja pracy tymczasowej,2400,1.2,6.6,MEDIUM
+Poland,Business services,Staffing agency,Agencja pracy,leasing pracowniczy,480,2.94,7.96,LOW
+Poland,Business services,Staffing agency,Agencja pracy,pracownicy z zagranicy,90,3.14,17.77,HIGH
+Poland,Business services,Transport and freight,Transport i spedycja,firma transportowa,9900,2.64,8.68,LOW
+Poland,Business services,Transport and freight,Transport i spedycja,spedycja,8100,3.53,13.06,LOW
+Poland,Business services,Transport and freight,Transport i spedycja,transport międzynarodowy,4400,5.07,24.47,LOW
+Poland,Events and leisure,Wedding venue,Sala weselna,sala weselna,49500,1.16,4.42,LOW
+Poland,Events and leisure,Wedding venue,Sala weselna,sale weselne,8100,0.9,4.25,LOW
+Poland,Events and leisure,Wedding venue,Sala weselna,wesele,60500,1.25,5.31,LOW
+Poland,Events and leisure,Wedding venue,Sala weselna,dom weselny,9900,1.32,5.72,LOW
+Poland,Events and leisure,Wedding photographer,Fotograf ślubny,fotograf ślubny,1900,1.37,5.13,LOW
+Poland,Events and leisure,Wedding photographer,Fotograf ślubny,fotograf na wesele,590,1.41,4.77,MEDIUM
+Poland,Events and leisure,Wedding photographer,Fotograf ślubny,kamerzysta na wesele,1300,1.44,3.68,MEDIUM
+Poland,Events and leisure,Wedding photographer,Fotograf ślubny,sesja ślubna,1000,1.19,3.55,LOW
+Poland,Events and leisure,Meal delivery diet,Catering dietetyczny,catering dietetyczny,9900,3.42,16.84,HIGH
+Poland,Events and leisure,Meal delivery diet,Catering dietetyczny,dieta pudełkowa,9900,2.58,12.64,HIGH
+Poland,Events and leisure,Meal delivery diet,Catering dietetyczny,catering dietetyczny cena,70,0.56,3.39,HIGH
+Poland,Events and leisure,Meal delivery diet,Catering dietetyczny,catering dietetyczny ranking,210,2.8,13.85,HIGH
+Poland,Events and leisure,Gym and personal trainer,Siłownia i trener,siłownia,201000,1.04,6.82,MEDIUM
+Poland,Events and leisure,Gym and personal trainer,Siłownia i trener,trener personalny,8100,1.31,6.2,LOW
+Poland,Events and leisure,Gym and personal trainer,Siłownia i trener,karnet na siłownię,2400,0.79,4.25,MEDIUM
+Poland,Events and leisure,Gym and personal trainer,Siłownia i trener,trening personalny,1600,1.82,6.89,LOW
+Warsaw,Law,Divorce lawyer,"Adwokat, rozwód",adwokat rozwód,390,5.27,18.09,LOW
+Warsaw,Law,Divorce lawyer,"Adwokat, rozwód",adwokat od rozwodów,40,5.18,11.26,MEDIUM
+Warsaw,Law,Divorce lawyer,"Adwokat, rozwód",prawnik rozwód,70,6.9,31.73,HIGH
+Warsaw,Law,Divorce lawyer,"Adwokat, rozwód",kancelaria rozwodowa,20,4.95,40.86,LOW
+Warsaw,Law,Divorce lawyer,"Adwokat, rozwód",pozew o rozwód,880,0.99,3.38,MEDIUM
+Warsaw,Law,Criminal defence lawyer,Adwokat karny,adwokat karny,20,12.62,30.98,HIGH
+Warsaw,Law,Criminal defence lawyer,Adwokat karny,prawnik karny,10,6.09,19.88,MEDIUM
+Warsaw,Health and beauty,Dental implants,Implanty zębów,implanty zębów,880,2.05,11.43,MEDIUM
+Warsaw,Health and beauty,Dental implants,Implanty zębów,implanty zębów cena,1600,1.35,4.88,HIGH
+Warsaw,Health and beauty,Dental implants,Implanty zębów,implant zęba,880,1.73,8.58,MEDIUM
+Warsaw,Health and beauty,Dental implants,Implanty zębów,implanty stomatologiczne,70,2.74,15.31,LOW
+Warsaw,Health and beauty,Dental implants,Implanty zębów,implanty all on 4,30,3.24,14.4,MEDIUM
+Warsaw,Health and beauty,Orthodontist,Ortodonta,ortodonta,3600,3.54,15.88,MEDIUM
+Warsaw,Health and beauty,Orthodontist,Ortodonta,aparat na zęby,1000,2.11,6.27,MEDIUM
+Warsaw,Health and beauty,Orthodontist,Ortodonta,aparat ortodontyczny cena,390,1.27,4.24,MEDIUM
+Warsaw,Health and beauty,Orthodontist,Ortodonta,nakładki na zęby,1600,1.83,5.8,HIGH
+Warsaw,Health and beauty,Orthodontist,Ortodonta,invisalign,3600,3.85,46.34,MEDIUM
+Warsaw,Health and beauty,Dentist,Stomatolog,stomatolog,14800,3.1,8.73,MEDIUM
+Warsaw,Health and beauty,Dentist,Stomatolog,dentysta,14800,3.15,9.55,MEDIUM
+Warsaw,Health and beauty,Dentist,Stomatolog,dentysta prywatnie,70,2.46,8.06,MEDIUM
+Warsaw,Health and beauty,Dentist,Stomatolog,leczenie kanałowe,1900,1.41,7.31,MEDIUM
+Warsaw,Health and beauty,Dentist,Stomatolog,wybielanie zębów,2900,1.46,6.17,HIGH
+Warsaw,Health and beauty,Aesthetic medicine,Medycyna estetyczna,medycyna estetyczna,1900,2.01,12.67,MEDIUM
+Warsaw,Health and beauty,Aesthetic medicine,Medycyna estetyczna,kwas hialuronowy usta,140,1.68,5.25,HIGH
+Warsaw,Health and beauty,Aesthetic medicine,Medycyna estetyczna,mezoterapia igłowa,2900,1.64,3.42,HIGH
+Warsaw,Health and beauty,Aesthetic medicine,Medycyna estetyczna,lifting twarzy,1300,1.46,4.44,HIGH
+Warsaw,Health and beauty,Psychologist and psychotherapy,Psycholog i psychoterapia,psycholog,5400,3.84,9.55,MEDIUM
+Warsaw,Health and beauty,Psychologist and psychotherapy,Psycholog i psychoterapia,psychoterapeuta,1300,3.66,11.5,MEDIUM
+Warsaw,Health and beauty,Psychologist and psychotherapy,Psycholog i psychoterapia,psychoterapia,2900,4.85,11.94,MEDIUM
+Warsaw,Health and beauty,Psychologist and psychotherapy,Psycholog i psychoterapia,psycholog online,1000,8.53,22.79,HIGH
+Warsaw,Health and beauty,Psychologist and psychotherapy,Psycholog i psychoterapia,terapia par,480,3.56,10.23,MEDIUM
+Warsaw,Health and beauty,Physiotherapy,Fizjoterapia,fizjoterapeuta,2900,1.7,5.4,MEDIUM
+Warsaw,Health and beauty,Physiotherapy,Fizjoterapia,fizjoterapia,5400,1.78,4.57,LOW
+Warsaw,Health and beauty,Physiotherapy,Fizjoterapia,rehabilitacja kręgosłupa,140,1.37,4.16,HIGH
+Warsaw,Health and beauty,Physiotherapy,Fizjoterapia,masaż leczniczy,390,1.87,4.68,HIGH
+Warsaw,Health and beauty,Laser eye surgery,Laserowa korekcja wzroku,laserowa korekcja wzroku,1600,2.78,17.85,MEDIUM
+Warsaw,Health and beauty,Laser eye surgery,Laserowa korekcja wzroku,laserowa korekcja wzroku cena,880,0.8,3.58,MEDIUM
+Warsaw,Health and beauty,Laser eye surgery,Laserowa korekcja wzroku,operacja zaćmy,590,0.89,10.14,MEDIUM
+Warsaw,Health and beauty,Laser eye surgery,Laserowa korekcja wzroku,okulista prywatnie,170,1.43,4.99,MEDIUM
+Warsaw,Health and beauty,Vet,Weterynarz,weterynarz,33100,0.79,4.49,MEDIUM
+Warsaw,Health and beauty,Vet,Weterynarz,weterynarz całodobowy,880,0.82,3.83,LOW
+Warsaw,Health and beauty,Vet,Weterynarz,klinika weterynaryjna,1300,1.06,4.83,LOW
+Warsaw,Home and renovation,Plumber,Hydraulik,hydraulik,3600,2.83,10.02,LOW
+Warsaw,Home and renovation,Plumber,Hydraulik,pogotowie hydrauliczne,390,4.35,14.7,MEDIUM
+Warsaw,Home and renovation,Plumber,Hydraulik,hydraulik 24h,40,4.34,12.71,HIGH
+Warsaw,Home and renovation,Plumber,Hydraulik,udrażnianie kanalizacji,110,4.74,21.0,HIGH
+Warsaw,Home and renovation,Plumber,Hydraulik,usługi hydrauliczne,590,2.09,9.78,LOW
+Warsaw,Home and renovation,Electrician,Elektryk,elektryk,2900,2.62,12.57,LOW
+Warsaw,Home and renovation,Electrician,Elektryk,usługi elektryczne,480,2.06,12.21,LOW
+Warsaw,Home and renovation,Electrician,Elektryk,pogotowie elektryczne,480,3.63,15.98,MEDIUM
+Warsaw,Home and renovation,Electrician,Elektryk,instalacja elektryczna w domu,140,1.93,6.68,LOW
+Warsaw,Home and renovation,Roofer,Dekarz,dekarz,1600,1.88,7.59,LOW
+Warsaw,Home and renovation,Roofer,Dekarz,naprawa dachu,170,2.39,8.89,MEDIUM
+Warsaw,Home and renovation,Roofer,Dekarz,usługi dekarskie,320,2.54,9.7,MEDIUM
+Warsaw,Home and renovation,Roofer,Dekarz,remont dachu,140,3.19,14.14,MEDIUM
+Warsaw,Home and renovation,Roofer,Dekarz,krycie dachu,20,1.88,7.81,HIGH
+Warsaw,Home and renovation,Windows and doors,Okna i drzwi,okna pcv,590,1.36,5.62,HIGH
+Warsaw,Home and renovation,Windows and doors,Okna i drzwi,okna pcv cena,90,0.45,2.42,HIGH
+Warsaw,Home and renovation,Windows and doors,Okna i drzwi,wymiana okien,320,2.1,7.34,MEDIUM
+Warsaw,Home and renovation,Windows and doors,Okna i drzwi,drzwi zewnętrzne,6600,0.49,2.19,HIGH
+Warsaw,Home and renovation,Windows and doors,Okna i drzwi,okna drewniane,480,1.08,5.75,HIGH
+Warsaw,Home and renovation,Heat pumps,Pompy ciepła,pompa ciepła,6600,1.22,3.66,HIGH
+Warsaw,Home and renovation,Heat pumps,Pompy ciepła,pompa ciepła cena,480,0.77,2.14,HIGH
+Warsaw,Home and renovation,Heat pumps,Pompy ciepła,montaż pompy ciepła,170,2.86,11.2,MEDIUM
+Warsaw,Home and renovation,Heat pumps,Pompy ciepła,pompa ciepła powietrze woda,320,1.26,4.13,HIGH
+Warsaw,Home and renovation,Solar panels,Fotowoltaika,fotowoltaika,12100,3.05,14.97,LOW
+Warsaw,Home and renovation,Solar panels,Fotowoltaika,panele fotowoltaiczne,2900,0.45,2.84,HIGH
+Warsaw,Home and renovation,Solar panels,Fotowoltaika,fotowoltaika cena,110,1.26,3.28,HIGH
+Warsaw,Home and renovation,Solar panels,Fotowoltaika,magazyn energii,4400,1.07,3.67,HIGH
+Warsaw,Home and renovation,Solar panels,Fotowoltaika,instalacja fotowoltaiczna,390,2.02,18.38,HIGH
+Warsaw,Home and renovation,Air conditioning,Klimatyzacja,klimatyzacja,8100,1.33,6.95,HIGH
+Warsaw,Home and renovation,Air conditioning,Klimatyzacja,klimatyzacja do domu,2400,1.54,6.62,HIGH
+Warsaw,Home and renovation,Air conditioning,Klimatyzacja,montaż klimatyzacji,1000,4.92,14.52,MEDIUM
+Warsaw,Home and renovation,Air conditioning,Klimatyzacja,klimatyzacja cena z montażem,90,2.32,7.41,HIGH
+Warsaw,Home and renovation,Home renovation,Wykończenie wnętrz,wykończenie mieszkania,390,5.83,18.2,MEDIUM
+Warsaw,Home and renovation,Home renovation,Wykończenie wnętrz,remont mieszkania,210,4.07,11.43,MEDIUM
+Warsaw,Home and renovation,Home renovation,Wykończenie wnętrz,wykończenie wnętrz,260,6.37,22.89,MEDIUM
+Warsaw,Home and renovation,Home renovation,Wykończenie wnętrz,firma remontowa,320,3.08,9.41,LOW
+Warsaw,Home and renovation,Home renovation,Wykończenie wnętrz,remont łazienki,590,1.77,5.89,MEDIUM
+Warsaw,Home and renovation,Fitted kitchens,Kuchnie na wymiar,kuchnie na wymiar,1300,1.24,4.72,HIGH
+Warsaw,Home and renovation,Fitted kitchens,Kuchnie na wymiar,meble kuchenne na wymiar,590,1.56,4.11,HIGH
+Warsaw,Home and renovation,Fitted kitchens,Kuchnie na wymiar,meble na wymiar,5400,1.11,4.6,HIGH
+Warsaw,Home and renovation,Fitted kitchens,Kuchnie na wymiar,szafy na wymiar,2400,1.35,12.1,HIGH
+Warsaw,Home and renovation,Removals,Przeprowadzki,przeprowadzki,1300,8.44,30.6,MEDIUM
+Warsaw,Home and renovation,Removals,Przeprowadzki,firma przeprowadzkowa,320,8.47,30.28,MEDIUM
+Warsaw,Home and renovation,Removals,Przeprowadzki,przeprowadzki cennik,50,3.97,21.11,MEDIUM
+Warsaw,Home and renovation,Removals,Przeprowadzki,transport mebli,170,3.68,11.4,HIGH
+Warsaw,Home and renovation,Cleaning company,Firma sprzątająca,firma sprzątająca,590,3.46,15.61,LOW
+Warsaw,Home and renovation,Cleaning company,Firma sprzątająca,sprzątanie biur,320,8.38,38.88,MEDIUM
+Warsaw,Home and renovation,Cleaning company,Firma sprzątająca,sprzątanie mieszkań,720,1.93,10.29,MEDIUM
+Warsaw,Home and renovation,Cleaning company,Firma sprzątająca,mycie okien,590,2.37,8.34,MEDIUM
+Warsaw,Home and renovation,Cleaning company,Firma sprzątająca,pranie tapicerki,720,2.74,12.61,MEDIUM
+Warsaw,Home and renovation,Locksmith,Ślusarz,ślusarz,1600,7.72,33.27,MEDIUM
+Warsaw,Home and renovation,Locksmith,Ślusarz,pogotowie ślusarskie,320,6.83,26.5,MEDIUM
+Warsaw,Home and renovation,Locksmith,Ślusarz,otwieranie drzwi,170,0.17,22.08,MEDIUM
+Warsaw,Home and renovation,Locksmith,Ślusarz,awaryjne otwieranie zamków,110,7.41,33.37,HIGH
+Warsaw,Automotive,Car detailing,Auto detailing,auto detailing,1300,1.61,4.5,MEDIUM
+Warsaw,Automotive,Car detailing,Auto detailing,detailing samochodowy,320,1.53,3.55,HIGH
+Warsaw,Automotive,Car detailing,Auto detailing,powłoka ceramiczna,720,1.16,3.32,HIGH
+Warsaw,Automotive,Car detailing,Auto detailing,folia ppf,1000,1.33,3.18,HIGH
+Warsaw,Automotive,Car detailing,Auto detailing,korekta lakieru,260,1.24,2.42,HIGH
+Warsaw,Automotive,Car mechanic,Mechanik,mechanik,9900,1.9,6.26,LOW
+Warsaw,Automotive,Car mechanic,Mechanik,warsztat samochodowy,12100,2.43,9.45,LOW
+Warsaw,Automotive,Car mechanic,Mechanik,serwis samochodowy,4400,2.88,8.5,MEDIUM
+Warsaw,Automotive,Car mechanic,Mechanik,wymiana rozrządu,480,2.32,8.48,LOW
+Warsaw,Automotive,Car mechanic,Mechanik,naprawa skrzyni biegów,390,1.94,5.93,MEDIUM
+Warsaw,Automotive,Car rental,Wynajem samochodów,wynajem samochodów,2400,1.97,7.52,HIGH
+Warsaw,Automotive,Car rental,Wynajem samochodów,wypożyczalnia samochodów,4400,1.67,6.31,MEDIUM
+Warsaw,Automotive,Car rental,Wynajem samochodów,wynajem aut,1600,2.17,7.2,MEDIUM
+Warsaw,Automotive,Car rental,Wynajem samochodów,wynajem długoterminowy,2900,1.69,7.26,HIGH
+Warsaw,Automotive,Roadside assistance,Pomoc drogowa,pomoc drogowa,1900,6.3,31.43,MEDIUM
+Warsaw,Automotive,Roadside assistance,Pomoc drogowa,laweta,1900,5.25,29.82,MEDIUM
+Warsaw,Automotive,Roadside assistance,Pomoc drogowa,holowanie,480,7.66,33.83,MEDIUM
+Warsaw,Automotive,Roadside assistance,Pomoc drogowa,pomoc drogowa 24h,140,9.49,34.21,LOW
+Warsaw,Automotive,Car buying service,Skup aut,skup aut,1900,3.17,9.56,MEDIUM
+Warsaw,Automotive,Car buying service,Skup aut,skup samochodów,720,2.96,10.29,MEDIUM
+Warsaw,Automotive,Car buying service,Skup aut,skup aut za gotówkę,170,2.48,11.45,MEDIUM
+Warsaw,Automotive,Car buying service,Skup aut,skup aut uszkodzonych,170,3.18,7.73,HIGH
+Warsaw,Finance,Accounting firm,Biuro rachunkowe,biuro rachunkowe,3600,9.93,94.87,LOW
+Warsaw,Finance,Accounting firm,Biuro rachunkowe,księgowość online,590,12.74,144.82,HIGH
+Warsaw,Finance,Accounting firm,Biuro rachunkowe,księgowa,1900,5.91,28.89,LOW
+Warsaw,Finance,Accounting firm,Biuro rachunkowe,usługi księgowe,480,8.87,35.73,LOW
+Warsaw,Finance,Accounting firm,Biuro rachunkowe,księgowość dla firm,90,11.32,112.19,MEDIUM
+Warsaw,Finance,Estate agent,Biuro nieruchomości,biuro nieruchomości,1300,5.72,19.18,MEDIUM
+Warsaw,Finance,Estate agent,Biuro nieruchomości,sprzedaż mieszkania,1000,0.53,7.98,MEDIUM
+Warsaw,Finance,Estate agent,Biuro nieruchomości,skup mieszkań,170,37.17,80.16,MEDIUM
+Warsaw,Finance,Estate agent,Biuro nieruchomości,skup nieruchomości,320,13.38,62.41,HIGH
+Warsaw,Finance,Estate agent,Biuro nieruchomości,wycena mieszkania,320,4.62,15.63,HIGH
+Warsaw,Education,English course,Kurs angielskiego,kurs angielskiego,480,4.96,25.11,HIGH
+Warsaw,Education,English course,Kurs angielskiego,szkoła językowa,880,6.22,31.55,MEDIUM
+Warsaw,Education,English course,Kurs angielskiego,angielski online,590,10.84,61.31,HIGH
+Warsaw,Education,English course,Kurs angielskiego,korepetycje z angielskiego,210,4.04,21.34,HIGH
+Warsaw,Education,Driving school,Prawo jazdy,szkoła jazdy,4400,1.34,4.17,MEDIUM
+Warsaw,Education,Driving school,Prawo jazdy,kurs prawa jazdy,880,0.96,1.92,MEDIUM
+Warsaw,Education,Driving school,Prawo jazdy,kurs prawa jazdy cena,260,1.04,1.65,MEDIUM
+Warsaw,Business services,Translation services,Tłumaczenia,biuro tłumaczeń,590,7.59,42.08,LOW
+Warsaw,Business services,Translation services,Tłumaczenia,tłumacz przysięgły,1900,4.77,20.36,MEDIUM
+Warsaw,Business services,Translation services,Tłumaczenia,tłumaczenia przysięgłe,480,7.92,21.88,MEDIUM
+Warsaw,Business services,Translation services,Tłumaczenia,tłumaczenie dokumentów,210,3.87,15.29,HIGH
+Warsaw,Business services,Staffing agency,Agencja pracy,agencja pracy,880,1.37,6.07,MEDIUM
+Warsaw,Business services,Staffing agency,Agencja pracy,agencja pracy tymczasowej,590,1.19,6.82,MEDIUM
+Warsaw,Business services,Staffing agency,Agencja pracy,leasing pracowniczy,110,2.69,8.88,LOW
+Warsaw,Business services,Staffing agency,Agencja pracy,pracownicy z zagranicy,10,2.69,24.67,HIGH
+Warsaw,Events and leisure,Wedding venue,Sala weselna,sala weselna,9900,2.65,4.49,LOW
+Warsaw,Events and leisure,Wedding venue,Sala weselna,sale weselne,1600,1.77,4.66,LOW
+Warsaw,Events and leisure,Wedding venue,Sala weselna,wesele,9900,1.14,5.31,LOW
+Warsaw,Events and leisure,Wedding venue,Sala weselna,dom weselny,1300,2.14,6.29,LOW
+Warsaw,Events and leisure,Wedding photographer,Fotograf ślubny,fotograf ślubny,320,2.0,6.31,MEDIUM
+Warsaw,Events and leisure,Wedding photographer,Fotograf ślubny,fotograf na wesele,70,1.65,5.88,MEDIUM
+Warsaw,Events and leisure,Wedding photographer,Fotograf ślubny,kamerzysta na wesele,260,1.55,4.49,MEDIUM
+Warsaw,Events and leisure,Wedding photographer,Fotograf ślubny,sesja ślubna,140,1.59,5.44,LOW
+Warsaw,Events and leisure,Meal delivery diet,Catering dietetyczny,catering dietetyczny,1900,4.23,21.09,HIGH
+Warsaw,Events and leisure,Meal delivery diet,Catering dietetyczny,dieta pudełkowa,1900,3.47,17.32,HIGH
+Warsaw,Events and leisure,Meal delivery diet,Catering dietetyczny,catering dietetyczny ranking,40,3.68,14.49,HIGH
+Warsaw,Events and leisure,Gym and personal trainer,Siłownia i trener,siłownia,40500,1.11,6.58,MEDIUM
+Warsaw,Events and leisure,Gym and personal trainer,Siłownia i trener,trener personalny,1300,1.18,3.72,LOW
+Warsaw,Events and leisure,Gym and personal trainer,Siłownia i trener,karnet na siłownię,390,0.87,4.83,MEDIUM
+Warsaw,Events and leisure,Gym and personal trainer,Siłownia i trener,trening personalny,390,1.84,6.3,LOW
+Krakow,Law,Divorce lawyer,"Adwokat, rozwód",adwokat rozwód,70,9.0,14.91,MEDIUM
+Krakow,Law,Divorce lawyer,"Adwokat, rozwód",adwokat od rozwodów,10,2.96,16.0,HIGH
+Krakow,Law,Divorce lawyer,"Adwokat, rozwód",prawnik rozwód,10,2.25,14.86,MEDIUM
+Krakow,Law,Divorce lawyer,"Adwokat, rozwód",kancelaria rozwodowa,10,11.47,14.83,HIGH
+Krakow,Law,Divorce lawyer,"Adwokat, rozwód",pozew o rozwód,210,0.77,2.96,MEDIUM
+Krakow,Health and beauty,Dental implants,Implanty zębów,implanty zębów,260,2.59,8.39,MEDIUM
+Krakow,Health and beauty,Dental implants,Implanty zębów,implanty zębów cena,390,1.34,4.4,HIGH
+Krakow,Health and beauty,Dental implants,Implanty zębów,implant zęba,210,2.11,6.73,MEDIUM
+Krakow,Health and beauty,Dental implants,Implanty zębów,implanty all on 4,10,2.97,13.83,MEDIUM
+Krakow,Health and beauty,Orthodontist,Ortodonta,ortodonta,1300,2.06,6.89,MEDIUM
+Krakow,Health and beauty,Orthodontist,Ortodonta,aparat na zęby,320,1.27,6.05,MEDIUM
+Krakow,Health and beauty,Orthodontist,Ortodonta,aparat ortodontyczny cena,90,0.92,2.31,MEDIUM
+Krakow,Health and beauty,Orthodontist,Ortodonta,nakładki na zęby,390,1.01,4.59,HIGH
+Krakow,Health and beauty,Orthodontist,Ortodonta,invisalign,880,6.94,46.33,MEDIUM
+Krakow,Health and beauty,Dentist,Stomatolog,stomatolog,4400,4.43,18.42,MEDIUM
+Krakow,Health and beauty,Dentist,Stomatolog,dentysta,5400,5.26,18.38,MEDIUM
+Krakow,Health and beauty,Dentist,Stomatolog,dentysta prywatnie,20,2.1,4.79,HIGH
+Krakow,Health and beauty,Dentist,Stomatolog,leczenie kanałowe,720,1.47,6.81,MEDIUM
+Krakow,Health and beauty,Dentist,Stomatolog,wybielanie zębów,720,1.18,4.58,HIGH
+Krakow,Health and beauty,Aesthetic medicine,Medycyna estetyczna,medycyna estetyczna,590,2.16,5.56,MEDIUM
+Krakow,Health and beauty,Aesthetic medicine,Medycyna estetyczna,kwas hialuronowy usta,40,1.76,7.89,HIGH
+Krakow,Health and beauty,Aesthetic medicine,Medycyna estetyczna,mezoterapia igłowa,1000,1.19,4.52,HIGH
+Krakow,Health and beauty,Aesthetic medicine,Medycyna estetyczna,lifting twarzy,320,1.0,2.97,HIGH
+Krakow,Health and beauty,Psychologist and psychotherapy,Psycholog i psychoterapia,psycholog,1600,2.07,6.96,MEDIUM
+Krakow,Health and beauty,Psychologist and psychotherapy,Psycholog i psychoterapia,psychoterapeuta,480,2.15,7.99,LOW
+Krakow,Health and beauty,Psychologist and psychotherapy,Psycholog i psychoterapia,psychoterapia,1000,2.39,8.9,MEDIUM
+Krakow,Health and beauty,Psychologist and psychotherapy,Psycholog i psychoterapia,psycholog online,210,8.03,17.15,HIGH
+Krakow,Health and beauty,Psychologist and psychotherapy,Psycholog i psychoterapia,terapia par,140,2.15,6.29,MEDIUM
+Krakow,Health and beauty,Physiotherapy,Fizjoterapia,fizjoterapeuta,1000,1.4,5.27,MEDIUM
+Krakow,Health and beauty,Physiotherapy,Fizjoterapia,fizjoterapia,2400,1.57,4.59,MEDIUM
+Krakow,Health and beauty,Physiotherapy,Fizjoterapia,rehabilitacja kręgosłupa,20,1.05,2.72,MEDIUM
+Krakow,Health and beauty,Physiotherapy,Fizjoterapia,masaż leczniczy,110,1.27,4.01,MEDIUM
+Krakow,Health and beauty,Laser eye surgery,Laserowa korekcja wzroku,laserowa korekcja wzroku,390,4.92,14.6,MEDIUM
+Krakow,Health and beauty,Laser eye surgery,Laserowa korekcja wzroku,laserowa korekcja wzroku cena,210,1.3,7.38,MEDIUM
+Krakow,Health and beauty,Laser eye surgery,Laserowa korekcja wzroku,operacja zaćmy,110,0.87,4.24,MEDIUM
+Krakow,Health and beauty,Laser eye surgery,Laserowa korekcja wzroku,okulista prywatnie,50,1.41,5.19,HIGH
+Krakow,Health and beauty,Vet,Weterynarz,weterynarz,9900,0.98,6.29,MEDIUM
+Krakow,Health and beauty,Vet,Weterynarz,weterynarz całodobowy,320,0.83,1.54,MEDIUM
+Krakow,Health and beauty,Vet,Weterynarz,klinika weterynaryjna,260,0.98,4.79,LOW
+Krakow,Home and renovation,Plumber,Hydraulik,hydraulik,1000,1.88,7.26,LOW
+Krakow,Home and renovation,Plumber,Hydraulik,pogotowie hydrauliczne,170,1.98,9.0,LOW
+Krakow,Home and renovation,Plumber,Hydraulik,hydraulik 24h,10,2.16,14.98,MEDIUM
+Krakow,Home and renovation,Plumber,Hydraulik,udrażnianie kanalizacji,10,2.29,8.78,HIGH
+Krakow,Home and renovation,Plumber,Hydraulik,usługi hydrauliczne,110,1.62,8.7,MEDIUM
+Krakow,Home and renovation,Electrician,Elektryk,elektryk,1000,1.83,5.57,LOW
+Krakow,Home and renovation,Electrician,Elektryk,usługi elektryczne,170,1.61,6.35,MEDIUM
+Krakow,Home and renovation,Electrician,Elektryk,pogotowie elektryczne,170,1.73,9.47,LOW
+Krakow,Home and renovation,Roofer,Dekarz,dekarz,880,1.45,4.41,LOW
+Krakow,Home and renovation,Roofer,Dekarz,naprawa dachu,40,3.98,27.02,MEDIUM
+Krakow,Home and renovation,Roofer,Dekarz,usługi dekarskie,140,1.39,9.47,LOW
+Krakow,Home and renovation,Roofer,Dekarz,remont dachu,40,4.5,18.57,LOW
+Krakow,Home and renovation,Windows and doors,Okna i drzwi,okna pcv,170,1.79,7.41,HIGH
+Krakow,Home and renovation,Windows and doors,Okna i drzwi,okna pcv cena,20,0.88,2.48,HIGH
+Krakow,Home and renovation,Windows and doors,Okna i drzwi,wymiana okien,70,1.71,4.61,MEDIUM
+Krakow,Home and renovation,Windows and doors,Okna i drzwi,drzwi zewnętrzne,1900,0.58,2.1,HIGH
+Krakow,Home and renovation,Windows and doors,Okna i drzwi,okna drewniane,140,1.31,5.61,HIGH
+Krakow,Home and renovation,Heat pumps,Pompy ciepła,pompa ciepła,1900,1.17,7.41,HIGH
+Krakow,Home and renovation,Heat pumps,Pompy ciepła,pompa ciepła cena,170,0.75,1.97,HIGH
+Krakow,Home and renovation,Heat pumps,Pompy ciepła,montaż pompy ciepła,50,3.38,15.4,HIGH
+Krakow,Home and renovation,Heat pumps,Pompy ciepła,pompa ciepła powietrze woda,90,1.2,3.84,HIGH
+Krakow,Home and renovation,Solar panels,Fotowoltaika,fotowoltaika,2900,3.25,15.43,MEDIUM
+Krakow,Home and renovation,Solar panels,Fotowoltaika,panele fotowoltaiczne,880,0.6,2.64,HIGH
+Krakow,Home and renovation,Solar panels,Fotowoltaika,fotowoltaika cena,30,1.63,3.25,HIGH
+Krakow,Home and renovation,Solar panels,Fotowoltaika,magazyn energii,1300,0.84,3.48,HIGH
+Krakow,Home and renovation,Solar panels,Fotowoltaika,instalacja fotowoltaiczna,110,1.63,5.49,HIGH
+Krakow,Home and renovation,Air conditioning,Klimatyzacja,klimatyzacja,2400,1.03,3.39,HIGH
+Krakow,Home and renovation,Air conditioning,Klimatyzacja,klimatyzacja do domu,720,1.42,8.27,HIGH
+Krakow,Home and renovation,Air conditioning,Klimatyzacja,montaż klimatyzacji,390,2.59,12.84,HIGH
+Krakow,Home and renovation,Air conditioning,Klimatyzacja,klimatyzacja cena z montażem,30,1.03,4.19,HIGH
+Krakow,Home and renovation,Home renovation,Wykończenie wnętrz,wykończenie mieszkania,170,4.66,29.45,HIGH
+Krakow,Home and renovation,Home renovation,Wykończenie wnętrz,remont mieszkania,70,4.8,12.77,MEDIUM
+Krakow,Home and renovation,Home renovation,Wykończenie wnętrz,wykończenie wnętrz,90,6.91,18.16,MEDIUM
+Krakow,Home and renovation,Home renovation,Wykończenie wnętrz,firma remontowa,210,3.62,13.37,LOW
+Krakow,Home and renovation,Home renovation,Wykończenie wnętrz,remont łazienki,140,1.38,5.82,MEDIUM
+Krakow,Home and renovation,Fitted kitchens,Kuchnie na wymiar,kuchnie na wymiar,260,1.95,6.84,HIGH
+Krakow,Home and renovation,Fitted kitchens,Kuchnie na wymiar,meble kuchenne na wymiar,140,1.42,4.54,HIGH
+Krakow,Home and renovation,Fitted kitchens,Kuchnie na wymiar,meble na wymiar,880,1.11,4.25,HIGH
+Krakow,Home and renovation,Fitted kitchens,Kuchnie na wymiar,szafy na wymiar,590,0.96,3.5,HIGH
+Krakow,Home and renovation,Removals,Przeprowadzki,przeprowadzki,390,3.79,13.78,LOW
+Krakow,Home and renovation,Removals,Przeprowadzki,firma przeprowadzkowa,110,3.83,13.84,MEDIUM
+Krakow,Home and renovation,Removals,Przeprowadzki,transport mebli,50,2.69,13.66,HIGH
+Krakow,Home and renovation,Cleaning company,Firma sprzątająca,firma sprzątająca,320,4.52,20.99,LOW
+Krakow,Home and renovation,Cleaning company,Firma sprzątająca,sprzątanie biur,140,8.53,36.53,MEDIUM
+Krakow,Home and renovation,Cleaning company,Firma sprzątająca,sprzątanie mieszkań,210,1.55,8.41,MEDIUM
+Krakow,Home and renovation,Cleaning company,Firma sprzątająca,mycie okien,170,1.07,6.79,HIGH
+Krakow,Home and renovation,Cleaning company,Firma sprzątająca,pranie tapicerki,260,3.71,7.7,HIGH
+Krakow,Home and renovation,Locksmith,Ślusarz,ślusarz,590,1.73,6.4,LOW
+Krakow,Home and renovation,Locksmith,Ślusarz,pogotowie ślusarskie,70,2.14,11.37,MEDIUM
+Krakow,Home and renovation,Locksmith,Ślusarz,otwieranie drzwi,30,2.24,15.69,LOW
+Krakow,Home and renovation,Locksmith,Ślusarz,awaryjne otwieranie zamków,40,0.49,11.93,MEDIUM
+Krakow,Automotive,Car detailing,Auto detailing,auto detailing,320,2.28,5.29,MEDIUM
+Krakow,Automotive,Car detailing,Auto detailing,detailing samochodowy,90,2.21,5.22,HIGH
+Krakow,Automotive,Car detailing,Auto detailing,powłoka ceramiczna,210,1.58,3.76,HIGH
+Krakow,Automotive,Car detailing,Auto detailing,folia ppf,390,1.27,2.95,HIGH
+Krakow,Automotive,Car detailing,Auto detailing,korekta lakieru,50,1.49,5.26,HIGH
+Krakow,Automotive,Car mechanic,Mechanik,mechanik,4400,1.71,7.74,MEDIUM
+Krakow,Automotive,Car mechanic,Mechanik,warsztat samochodowy,2400,2.33,7.51,LOW
+Krakow,Automotive,Car mechanic,Mechanik,serwis samochodowy,1900,2.28,7.68,MEDIUM
+Krakow,Automotive,Car mechanic,Mechanik,naprawa skrzyni biegów,70,2.06,4.43,MEDIUM
+Krakow,Automotive,Car rental,Wynajem samochodów,wynajem samochodów,590,1.77,7.54,MEDIUM
+Krakow,Automotive,Car rental,Wynajem samochodów,wypożyczalnia samochodów,1900,1.43,5.32,LOW
+Krakow,Automotive,Car rental,Wynajem samochodów,wynajem aut,320,1.71,6.64,HIGH
+Krakow,Automotive,Car rental,Wynajem samochodów,wynajem długoterminowy,590,1.52,6.38,HIGH
+Krakow,Automotive,Roadside assistance,Pomoc drogowa,pomoc drogowa,1000,5.82,29.52,MEDIUM
+Krakow,Automotive,Roadside assistance,Pomoc drogowa,laweta,720,5.18,28.26,MEDIUM
+Krakow,Automotive,Roadside assistance,Pomoc drogowa,holowanie,140,4.58,20.96,LOW
+Krakow,Automotive,Roadside assistance,Pomoc drogowa,pomoc drogowa 24h,10,11.67,24.58,MEDIUM
+Krakow,Automotive,Car buying service,Skup aut,skup aut,390,3.65,10.68,MEDIUM
+Krakow,Automotive,Car buying service,Skup aut,skup samochodów,390,4.24,9.68,MEDIUM
+Krakow,Automotive,Car buying service,Skup aut,skup aut za gotówkę,40,3.28,8.15,LOW
+Krakow,Automotive,Car buying service,Skup aut,skup aut uszkodzonych,20,2.65,7.07,HIGH
+Krakow,Finance,Accounting firm,Biuro rachunkowe,biuro rachunkowe,1300,6.36,87.06,LOW
+Krakow,Finance,Accounting firm,Biuro rachunkowe,księgowość online,110,15.51,166.8,HIGH
+Krakow,Finance,Accounting firm,Biuro rachunkowe,księgowa,590,5.9,22.54,LOW
+Krakow,Finance,Accounting firm,Biuro rachunkowe,usługi księgowe,90,8.08,28.97,MEDIUM
+Krakow,Finance,Estate agent,Biuro nieruchomości,biuro nieruchomości,590,4.26,9.52,MEDIUM
+Krakow,Finance,Estate agent,Biuro nieruchomości,sprzedaż mieszkania,170,0.36,7.03,MEDIUM
+Krakow,Finance,Estate agent,Biuro nieruchomości,skup mieszkań,20,34.21,127.11,MEDIUM
+Krakow,Finance,Estate agent,Biuro nieruchomości,skup nieruchomości,110,12.52,52.3,MEDIUM
+Krakow,Finance,Estate agent,Biuro nieruchomości,wycena mieszkania,70,2.81,7.28,HIGH
+Krakow,Education,English course,Kurs angielskiego,kurs angielskiego,140,4.33,18.6,MEDIUM
+Krakow,Education,English course,Kurs angielskiego,szkoła językowa,390,4.53,28.63,MEDIUM
+Krakow,Education,English course,Kurs angielskiego,angielski online,140,8.0,50.5,HIGH
+Krakow,Education,English course,Kurs angielskiego,korepetycje z angielskiego,70,2.14,23.75,HIGH
+Krakow,Education,Driving school,Prawo jazdy,szkoła jazdy,1300,1.4,3.67,MEDIUM
+Krakow,Education,Driving school,Prawo jazdy,kurs prawa jazdy,210,0.96,1.86,MEDIUM
+Krakow,Education,Driving school,Prawo jazdy,kurs prawa jazdy cena,50,0.81,1.27,MEDIUM
+Krakow,Business services,Translation services,Tłumaczenia,biuro tłumaczeń,260,8.49,42.36,MEDIUM
+Krakow,Business services,Translation services,Tłumaczenia,tłumacz przysięgły,320,3.42,13.75,MEDIUM
+Krakow,Business services,Translation services,Tłumaczenia,tłumaczenia przysięgłe,110,4.92,18.86,MEDIUM
+Krakow,Business services,Translation services,Tłumaczenia,tłumaczenie dokumentów,50,3.03,12.76,HIGH
+Krakow,Business services,Staffing agency,Agencja pracy,agencja pracy,210,1.3,3.61,MEDIUM
+Krakow,Business services,Staffing agency,Agencja pracy,agencja pracy tymczasowej,90,0.96,6.65,MEDIUM
+Krakow,Business services,Staffing agency,Agencja pracy,pracownicy z zagranicy,10,3.16,10.02,HIGH
+Krakow,Events and leisure,Wedding venue,Sala weselna,sala weselna,3600,1.39,4.17,LOW
+Krakow,Events and leisure,Wedding venue,Sala weselna,sale weselne,590,0.77,3.66,LOW
+Krakow,Events and leisure,Wedding venue,Sala weselna,wesele,8100,0.51,5.31,LOW
+Krakow,Events and leisure,Wedding venue,Sala weselna,dom weselny,1300,1.35,2.9,LOW
+Krakow,Events and leisure,Wedding photographer,Fotograf ślubny,fotograf ślubny,140,1.68,5.71,LOW
+Krakow,Events and leisure,Wedding photographer,Fotograf ślubny,fotograf na wesele,40,1.27,6.31,HIGH
+Krakow,Events and leisure,Wedding photographer,Fotograf ślubny,kamerzysta na wesele,30,1.74,5.25,MEDIUM
+Krakow,Events and leisure,Wedding photographer,Fotograf ślubny,sesja ślubna,70,1.37,1.97,LOW
+Krakow,Events and leisure,Meal delivery diet,Catering dietetyczny,catering dietetyczny,480,3.79,18.64,HIGH
+Krakow,Events and leisure,Meal delivery diet,Catering dietetyczny,dieta pudełkowa,480,2.99,15.42,HIGH
+Krakow,Events and leisure,Meal delivery diet,Catering dietetyczny,catering dietetyczny ranking,10,2.05,10.63,HIGH
+Krakow,Events and leisure,Gym and personal trainer,Siłownia i trener,siłownia,18100,0.87,6.57,MEDIUM
+Krakow,Events and leisure,Gym and personal trainer,Siłownia i trener,trener personalny,590,2.52,5.58,MEDIUM
+Krakow,Events and leisure,Gym and personal trainer,Siłownia i trener,karnet na siłownię,90,0.76,3.37,MEDIUM
+Krakow,Events and leisure,Gym and personal trainer,Siłownia i trener,trening personalny,210,2.52,6.04,MEDIUM
+Wroclaw,Law,Divorce lawyer,"Adwokat, rozwód",adwokat rozwód,70,6.98,13.81,MEDIUM
+Wroclaw,Law,Divorce lawyer,"Adwokat, rozwód",adwokat od rozwodów,10,8.23,10.9,HIGH
+Wroclaw,Law,Divorce lawyer,"Adwokat, rozwód",prawnik rozwód,10,8.46,15.34,HIGH
+Wroclaw,Law,Divorce lawyer,"Adwokat, rozwód",pozew o rozwód,320,1.09,3.29,MEDIUM
+Wroclaw,Law,Criminal defence lawyer,Adwokat karny,prawnik karny,10,6.84,50.36,HIGH
+Wroclaw,Health and beauty,Dental implants,Implanty zębów,implanty zębów,480,2.0,5.89,MEDIUM
+Wroclaw,Health and beauty,Dental implants,Implanty zębów,implanty zębów cena,480,1.45,3.79,HIGH
+Wroclaw,Health and beauty,Dental implants,Implanty zębów,implant zęba,260,1.84,4.8,MEDIUM
+Wroclaw,Health and beauty,Dental implants,Implanty zębów,implanty stomatologiczne,90,1.59,6.84,MEDIUM
+Wroclaw,Health and beauty,Orthodontist,Ortodonta,ortodonta,1300,1.65,6.88,MEDIUM
+Wroclaw,Health and beauty,Orthodontist,Ortodonta,aparat na zęby,480,1.54,4.58,MEDIUM
+Wroclaw,Health and beauty,Orthodontist,Ortodonta,aparat ortodontyczny cena,140,0.78,2.21,LOW
+Wroclaw,Health and beauty,Orthodontist,Ortodonta,nakładki na zęby,480,1.27,5.13,HIGH
+Wroclaw,Health and beauty,Orthodontist,Ortodonta,invisalign,880,3.28,46.32,MEDIUM
+Wroclaw,Health and beauty,Dentist,Stomatolog,stomatolog,4400,2.64,9.41,MEDIUM
+Wroclaw,Health and beauty,Dentist,Stomatolog,dentysta,4400,2.28,7.28,MEDIUM
+Wroclaw,Health and beauty,Dentist,Stomatolog,dentysta prywatnie,20,1.46,6.14,MEDIUM
+Wroclaw,Health and beauty,Dentist,Stomatolog,leczenie kanałowe,720,1.04,12.67,LOW
+Wroclaw,Health and beauty,Dentist,Stomatolog,wybielanie zębów,880,1.7,11.43,HIGH
+Wroclaw,Health and beauty,Aesthetic medicine,Medycyna estetyczna,medycyna estetyczna,390,1.92,23.26,MEDIUM
+Wroclaw,Health and beauty,Aesthetic medicine,Medycyna estetyczna,kwas hialuronowy usta,50,0.94,2.92,HIGH
+Wroclaw,Health and beauty,Aesthetic medicine,Medycyna estetyczna,mezoterapia igłowa,1000,1.04,2.36,HIGH
+Wroclaw,Health and beauty,Aesthetic medicine,Medycyna estetyczna,lifting twarzy,480,0.69,2.08,HIGH
+Wroclaw,Health and beauty,Psychologist and psychotherapy,Psycholog i psychoterapia,psycholog,1600,2.57,8.0,MEDIUM
+Wroclaw,Health and beauty,Psychologist and psychotherapy,Psycholog i psychoterapia,psychoterapeuta,390,2.2,8.99,MEDIUM
+Wroclaw,Health and beauty,Psychologist and psychotherapy,Psycholog i psychoterapia,psychoterapia,590,3.13,11.49,MEDIUM
+Wroclaw,Health and beauty,Psychologist and psychotherapy,Psycholog i psychoterapia,psycholog online,320,8.51,21.63,HIGH
+Wroclaw,Health and beauty,Psychologist and psychotherapy,Psycholog i psychoterapia,terapia par,110,1.7,7.09,MEDIUM
+Wroclaw,Health and beauty,Physiotherapy,Fizjoterapia,fizjoterapeuta,1000,1.25,4.73,LOW
+Wroclaw,Health and beauty,Physiotherapy,Fizjoterapia,fizjoterapia,1900,1.12,2.98,LOW
+Wroclaw,Health and beauty,Physiotherapy,Fizjoterapia,rehabilitacja kręgosłupa,70,0.92,2.06,MEDIUM
+Wroclaw,Health and beauty,Physiotherapy,Fizjoterapia,masaż leczniczy,90,1.51,3.69,LOW
+Wroclaw,Health and beauty,Laser eye surgery,Laserowa korekcja wzroku,laserowa korekcja wzroku,390,1.92,14.24,MEDIUM
+Wroclaw,Health and beauty,Laser eye surgery,Laserowa korekcja wzroku,laserowa korekcja wzroku cena,210,0.65,2.66,MEDIUM
+Wroclaw,Health and beauty,Laser eye surgery,Laserowa korekcja wzroku,operacja zaćmy,140,1.78,7.13,MEDIUM
+Wroclaw,Health and beauty,Laser eye surgery,Laserowa korekcja wzroku,okulista prywatnie,50,0.95,2.41,MEDIUM
+Wroclaw,Health and beauty,Vet,Weterynarz,weterynarz,9900,0.95,2.84,LOW
+Wroclaw,Health and beauty,Vet,Weterynarz,klinika weterynaryjna,260,1.03,4.82,LOW
+Wroclaw,Home and renovation,Plumber,Hydraulik,hydraulik,1000,1.47,4.85,LOW
+Wroclaw,Home and renovation,Plumber,Hydraulik,pogotowie hydrauliczne,110,1.78,4.25,MEDIUM
+Wroclaw,Home and renovation,Plumber,Hydraulik,udrażnianie kanalizacji,20,1.88,6.26,MEDIUM
+Wroclaw,Home and renovation,Plumber,Hydraulik,usługi hydrauliczne,170,1.34,5.25,LOW
+Wroclaw,Home and renovation,Electrician,Elektryk,elektryk,1300,2.06,6.73,LOW
+Wroclaw,Home and renovation,Electrician,Elektryk,usługi elektryczne,110,1.77,8.12,LOW
+Wroclaw,Home and renovation,Electrician,Elektryk,pogotowie elektryczne,140,1.95,14.7,MEDIUM
+Wroclaw,Home and renovation,Roofer,Dekarz,dekarz,590,1.33,5.49,LOW
+Wroclaw,Home and renovation,Roofer,Dekarz,naprawa dachu,30,2.23,8.58,MEDIUM
+Wroclaw,Home and renovation,Roofer,Dekarz,usługi dekarskie,140,1.13,6.61,LOW
+Wroclaw,Home and renovation,Roofer,Dekarz,remont dachu,50,1.97,6.35,MEDIUM
+Wroclaw,Home and renovation,Windows and doors,Okna i drzwi,okna pcv,210,1.62,11.0,HIGH
+Wroclaw,Home and renovation,Windows and doors,Okna i drzwi,okna pcv cena,10,0.4,1.63,HIGH
+Wroclaw,Home and renovation,Windows and doors,Okna i drzwi,wymiana okien,90,1.95,5.69,MEDIUM
+Wroclaw,Home and renovation,Windows and doors,Okna i drzwi,drzwi zewnętrzne,2400,0.54,1.88,HIGH
+Wroclaw,Home and renovation,Windows and doors,Okna i drzwi,okna drewniane,140,0.91,3.83,HIGH
+Wroclaw,Home and renovation,Heat pumps,Pompy ciepła,pompa ciepła,2400,1.24,3.58,HIGH
+Wroclaw,Home and renovation,Heat pumps,Pompy ciepła,pompa ciepła cena,210,0.75,2.6,HIGH
+Wroclaw,Home and renovation,Heat pumps,Pompy ciepła,montaż pompy ciepła,70,2.37,12.17,MEDIUM
+Wroclaw,Home and renovation,Heat pumps,Pompy ciepła,pompa ciepła powietrze woda,110,1.19,2.97,HIGH
+Wroclaw,Home and renovation,Solar panels,Fotowoltaika,fotowoltaika,3600,3.56,22.02,LOW
+Wroclaw,Home and renovation,Solar panels,Fotowoltaika,panele fotowoltaiczne,880,0.39,2.73,HIGH
+Wroclaw,Home and renovation,Solar panels,Fotowoltaika,fotowoltaika cena,30,1.58,4.0,HIGH
+Wroclaw,Home and renovation,Solar panels,Fotowoltaika,magazyn energii,1300,0.8,3.73,HIGH
+Wroclaw,Home and renovation,Solar panels,Fotowoltaika,instalacja fotowoltaiczna,110,1.98,4.7,HIGH
+Wroclaw,Home and renovation,Air conditioning,Klimatyzacja,klimatyzacja,2400,1.01,4.46,HIGH
+Wroclaw,Home and renovation,Air conditioning,Klimatyzacja,klimatyzacja do domu,590,1.57,4.44,HIGH
+Wroclaw,Home and renovation,Air conditioning,Klimatyzacja,montaż klimatyzacji,320,4.28,14.71,MEDIUM
+Wroclaw,Home and renovation,Air conditioning,Klimatyzacja,klimatyzacja cena z montażem,30,1.67,4.24,HIGH
+Wroclaw,Home and renovation,Home renovation,Wykończenie wnętrz,wykończenie mieszkania,140,2.98,14.71,HIGH
+Wroclaw,Home and renovation,Home renovation,Wykończenie wnętrz,remont mieszkania,90,2.29,8.12,LOW
+Wroclaw,Home and renovation,Home renovation,Wykończenie wnętrz,wykończenie wnętrz,70,4.1,14.66,LOW
+Wroclaw,Home and renovation,Home renovation,Wykończenie wnętrz,firma remontowa,90,2.21,7.75,LOW
+Wroclaw,Home and renovation,Home renovation,Wykończenie wnętrz,remont łazienki,170,1.37,3.48,MEDIUM
+Wroclaw,Home and renovation,Fitted kitchens,Kuchnie na wymiar,kuchnie na wymiar,320,1.97,4.83,HIGH
+Wroclaw,Home and renovation,Fitted kitchens,Kuchnie na wymiar,meble kuchenne na wymiar,170,1.25,4.75,HIGH
+Wroclaw,Home and renovation,Fitted kitchens,Kuchnie na wymiar,meble na wymiar,1000,1.95,6.72,HIGH
+Wroclaw,Home and renovation,Fitted kitchens,Kuchnie na wymiar,szafy na wymiar,720,0.89,3.76,HIGH
+Wroclaw,Home and renovation,Removals,Przeprowadzki,przeprowadzki,480,2.54,8.81,LOW
+Wroclaw,Home and renovation,Removals,Przeprowadzki,firma przeprowadzkowa,90,1.83,9.51,MEDIUM
+Wroclaw,Home and renovation,Removals,Przeprowadzki,przeprowadzki cennik,10,1.12,9.35,MEDIUM
+Wroclaw,Home and renovation,Removals,Przeprowadzki,transport mebli,50,2.5,7.38,HIGH
+Wroclaw,Home and renovation,Cleaning company,Firma sprzątająca,firma sprzątająca,170,3.92,10.36,MEDIUM
+Wroclaw,Home and renovation,Cleaning company,Firma sprzątająca,sprzątanie biur,90,3.17,30.34,MEDIUM
+Wroclaw,Home and renovation,Cleaning company,Firma sprzątająca,sprzątanie mieszkań,90,1.76,7.86,HIGH
+Wroclaw,Home and renovation,Cleaning company,Firma sprzątająca,mycie okien,140,1.67,10.12,MEDIUM
+Wroclaw,Home and renovation,Cleaning company,Firma sprzątająca,pranie tapicerki,260,2.24,8.9,MEDIUM
+Wroclaw,Home and renovation,Locksmith,Ślusarz,ślusarz,590,3.2,5.96,LOW
+Wroclaw,Home and renovation,Locksmith,Ślusarz,pogotowie ślusarskie,90,4.96,8.21,MEDIUM
+Wroclaw,Home and renovation,Locksmith,Ślusarz,otwieranie drzwi,40,5.92,9.04,MEDIUM
+Wroclaw,Home and renovation,Locksmith,Ślusarz,awaryjne otwieranie zamków,40,4.87,8.98,MEDIUM
+Wroclaw,Automotive,Car detailing,Auto detailing,auto detailing,320,1.59,5.15,MEDIUM
+Wroclaw,Automotive,Car detailing,Auto detailing,detailing samochodowy,110,0.96,3.61,MEDIUM
+Wroclaw,Automotive,Car detailing,Auto detailing,powłoka ceramiczna,260,0.64,2.12,HIGH
+Wroclaw,Automotive,Car detailing,Auto detailing,folia ppf,390,0.84,3.41,HIGH
+Wroclaw,Automotive,Car detailing,Auto detailing,korekta lakieru,90,0.83,2.88,MEDIUM
+Wroclaw,Automotive,Car mechanic,Mechanik,mechanik,3600,1.52,3.87,MEDIUM
+Wroclaw,Automotive,Car mechanic,Mechanik,warsztat samochodowy,3600,1.79,6.46,LOW
+Wroclaw,Automotive,Car mechanic,Mechanik,serwis samochodowy,1000,1.59,5.11,MEDIUM
+Wroclaw,Automotive,Car mechanic,Mechanik,wymiana rozrządu,170,2.04,10.21,LOW
+Wroclaw,Automotive,Car mechanic,Mechanik,naprawa skrzyni biegów,140,1.7,3.81,MEDIUM
+Wroclaw,Automotive,Car rental,Wynajem samochodów,wynajem samochodów,590,1.61,6.58,MEDIUM
+Wroclaw,Automotive,Car rental,Wynajem samochodów,wypożyczalnia samochodów,1000,1.66,5.83,MEDIUM
+Wroclaw,Automotive,Car rental,Wynajem samochodów,wynajem aut,480,1.79,6.63,MEDIUM
+Wroclaw,Automotive,Car rental,Wynajem samochodów,wynajem długoterminowy,880,1.56,7.24,HIGH
+Wroclaw,Automotive,Roadside assistance,Pomoc drogowa,pomoc drogowa,880,5.26,31.16,MEDIUM
+Wroclaw,Automotive,Roadside assistance,Pomoc drogowa,laweta,720,4.23,19.06,MEDIUM
+Wroclaw,Automotive,Roadside assistance,Pomoc drogowa,holowanie,110,7.63,29.21,LOW
+Wroclaw,Automotive,Car buying service,Skup aut,skup aut,880,3.65,7.43,MEDIUM
+Wroclaw,Automotive,Car buying service,Skup aut,skup samochodów,170,3.38,8.14,HIGH
+Wroclaw,Automotive,Car buying service,Skup aut,skup aut za gotówkę,40,3.26,7.24,HIGH
+Wroclaw,Automotive,Car buying service,Skup aut,skup aut uszkodzonych,50,3.39,6.89,HIGH
+Wroclaw,Finance,Accounting firm,Biuro rachunkowe,biuro rachunkowe,1600,8.48,65.49,LOW
+Wroclaw,Finance,Accounting firm,Biuro rachunkowe,księgowość online,170,14.11,171.27,HIGH
+Wroclaw,Finance,Accounting firm,Biuro rachunkowe,księgowa,720,5.33,21.76,LOW
+Wroclaw,Finance,Accounting firm,Biuro rachunkowe,usługi księgowe,90,9.75,36.11,LOW
+Wroclaw,Finance,Accounting firm,Biuro rachunkowe,księgowość dla firm,10,13.02,121.1,HIGH
+Wroclaw,Finance,Estate agent,Biuro nieruchomości,biuro nieruchomości,590,4.99,21.02,LOW
+Wroclaw,Finance,Estate agent,Biuro nieruchomości,sprzedaż mieszkania,260,0.2,4.8,MEDIUM
+Wroclaw,Finance,Estate agent,Biuro nieruchomości,skup mieszkań,30,39.33,93.46,HIGH
+Wroclaw,Finance,Estate agent,Biuro nieruchomości,skup nieruchomości,140,14.84,52.87,HIGH
+Wroclaw,Finance,Estate agent,Biuro nieruchomości,wycena mieszkania,50,2.62,12.44,HIGH
+Wroclaw,Education,English course,Kurs angielskiego,kurs angielskiego,140,4.14,18.17,HIGH
+Wroclaw,Education,English course,Kurs angielskiego,szkoła językowa,320,5.18,22.55,MEDIUM
+Wroclaw,Education,English course,Kurs angielskiego,angielski online,140,10.46,56.53,HIGH
+Wroclaw,Education,English course,Kurs angielskiego,korepetycje z angielskiego,50,4.1,21.53,HIGH
+Wroclaw,Education,Driving school,Prawo jazdy,szkoła jazdy,1600,1.45,5.38,MEDIUM
+Wroclaw,Education,Driving school,Prawo jazdy,kurs prawa jazdy,210,0.88,2.15,MEDIUM
+Wroclaw,Education,Driving school,Prawo jazdy,kurs prawa jazdy cena,50,0.71,1.25,MEDIUM
+Wroclaw,Business services,Translation services,Tłumaczenia,biuro tłumaczeń,110,4.84,15.85,MEDIUM
+Wroclaw,Business services,Translation services,Tłumaczenia,tłumacz przysięgły,390,4.32,14.82,MEDIUM
+Wroclaw,Business services,Translation services,Tłumaczenia,tłumaczenia przysięgłe,90,5.29,18.16,HIGH
+Wroclaw,Business services,Translation services,Tłumaczenia,tłumaczenie dokumentów,50,2.49,14.11,HIGH
+Wroclaw,Business services,Staffing agency,Agencja pracy,agencja pracy,590,1.55,4.79,MEDIUM
+Wroclaw,Business services,Staffing agency,Agencja pracy,agencja pracy tymczasowej,110,1.52,10.4,MEDIUM
+Wroclaw,Business services,Staffing agency,Agencja pracy,pracownicy z zagranicy,10,4.6,16.18,HIGH
+Wroclaw,Events and leisure,Wedding venue,Sala weselna,sala weselna,1900,0.99,3.42,LOW
+Wroclaw,Events and leisure,Wedding venue,Sala weselna,sale weselne,320,0.5,3.27,LOW
+Wroclaw,Events and leisure,Wedding venue,Sala weselna,wesele,2900,1.35,5.31,LOW
+Wroclaw,Events and leisure,Wedding venue,Sala weselna,dom weselny,320,1.29,5.55,LOW
+Wroclaw,Events and leisure,Wedding photographer,Fotograf ślubny,fotograf ślubny,110,1.24,6.09,LOW
+Wroclaw,Events and leisure,Wedding photographer,Fotograf ślubny,fotograf na wesele,20,0.84,5.41,MEDIUM
+Wroclaw,Events and leisure,Wedding photographer,Fotograf ślubny,kamerzysta na wesele,30,1.35,2.86,MEDIUM
+Wroclaw,Events and leisure,Meal delivery diet,Catering dietetyczny,catering dietetyczny,480,4.09,19.33,HIGH
+Wroclaw,Events and leisure,Meal delivery diet,Catering dietetyczny,dieta pudełkowa,480,3.32,14.11,HIGH
+Wroclaw,Events and leisure,Meal delivery diet,Catering dietetyczny,catering dietetyczny ranking,10,4.21,10.57,HIGH
+Wroclaw,Events and leisure,Gym and personal trainer,Siłownia i trener,siłownia,12100,0.93,8.07,MEDIUM
+Wroclaw,Events and leisure,Gym and personal trainer,Siłownia i trener,trener personalny,590,3.11,16.86,MEDIUM
+Wroclaw,Events and leisure,Gym and personal trainer,Siłownia i trener,karnet na siłownię,110,0.81,4.52,MEDIUM
+Wroclaw,Events and leisure,Gym and personal trainer,Siłownia i trener,trening personalny,210,4.61,16.97,MEDIUM
+Poznan,Law,Divorce lawyer,"Adwokat, rozwód",adwokat rozwód,70,3.24,14.37,MEDIUM
+Poznan,Law,Divorce lawyer,"Adwokat, rozwód",adwokat od rozwodów,10,5.23,18.01,HIGH
+Poznan,Law,Divorce lawyer,"Adwokat, rozwód",pozew o rozwód,260,1.04,2.44,MEDIUM
+Poznan,Health and beauty,Dental implants,Implanty zębów,implanty zębów,260,1.7,5.89,MEDIUM
+Poznan,Health and beauty,Dental implants,Implanty zębów,implanty zębów cena,320,1.42,3.97,MEDIUM
+Poznan,Health and beauty,Dental implants,Implanty zębów,implant zęba,210,1.59,5.3,MEDIUM
+Poznan,Health and beauty,Dental implants,Implanty zębów,implanty stomatologiczne,20,1.26,5.98,MEDIUM
+Poznan,Health and beauty,Dental implants,Implanty zębów,implanty all on 4,10,4.88,21.85,MEDIUM
+Poznan,Health and beauty,Orthodontist,Ortodonta,ortodonta,1000,2.34,64.51,LOW
+Poznan,Health and beauty,Orthodontist,Ortodonta,aparat na zęby,320,1.26,4.48,LOW
+Poznan,Health and beauty,Orthodontist,Ortodonta,aparat ortodontyczny cena,140,0.92,1.54,MEDIUM
+Poznan,Health and beauty,Orthodontist,Ortodonta,nakładki na zęby,390,1.13,4.52,HIGH
+Poznan,Health and beauty,Orthodontist,Ortodonta,invisalign,590,5.77,46.33,MEDIUM
+Poznan,Health and beauty,Dentist,Stomatolog,stomatolog,4400,1.45,5.89,LOW
+Poznan,Health and beauty,Dentist,Stomatolog,dentysta,2900,1.34,4.74,MEDIUM
+Poznan,Health and beauty,Dentist,Stomatolog,dentysta prywatnie,20,1.49,4.77,MEDIUM
+Poznan,Health and beauty,Dentist,Stomatolog,leczenie kanałowe,590,0.04,1.88,LOW
+Poznan,Health and beauty,Dentist,Stomatolog,wybielanie zębów,720,1.15,5.0,HIGH
+Poznan,Health and beauty,Aesthetic medicine,Medycyna estetyczna,medycyna estetyczna,720,1.83,4.51,MEDIUM
+Poznan,Health and beauty,Aesthetic medicine,Medycyna estetyczna,kwas hialuronowy usta,40,0.62,3.61,HIGH
+Poznan,Health and beauty,Aesthetic medicine,Medycyna estetyczna,mezoterapia igłowa,720,0.99,3.91,HIGH
+Poznan,Health and beauty,Aesthetic medicine,Medycyna estetyczna,lifting twarzy,320,0.62,2.52,HIGH
+Poznan,Health and beauty,Psychologist and psychotherapy,Psycholog i psychoterapia,psycholog,1300,1.89,6.72,MEDIUM
+Poznan,Health and beauty,Psychologist and psychotherapy,Psycholog i psychoterapia,psychoterapeuta,260,1.86,7.41,MEDIUM
+Poznan,Health and beauty,Psychologist and psychotherapy,Psycholog i psychoterapia,psychoterapia,390,2.37,8.88,MEDIUM
+Poznan,Health and beauty,Psychologist and psychotherapy,Psycholog i psychoterapia,psycholog online,480,8.1,20.26,MEDIUM
+Poznan,Health and beauty,Psychologist and psychotherapy,Psycholog i psychoterapia,terapia par,70,3.18,23.84,MEDIUM
+Poznan,Health and beauty,Physiotherapy,Fizjoterapia,fizjoterapeuta,880,1.7,5.28,MEDIUM
+Poznan,Health and beauty,Physiotherapy,Fizjoterapia,fizjoterapia,1300,1.15,4.54,LOW
+Poznan,Health and beauty,Physiotherapy,Fizjoterapia,rehabilitacja kręgosłupa,10,0.77,1.88,LOW
+Poznan,Health and beauty,Physiotherapy,Fizjoterapia,masaż leczniczy,50,1.93,4.24,HIGH
+Poznan,Health and beauty,Laser eye surgery,Laserowa korekcja wzroku,laserowa korekcja wzroku,320,1.63,13.27,MEDIUM
+Poznan,Health and beauty,Laser eye surgery,Laserowa korekcja wzroku,laserowa korekcja wzroku cena,170,0.69,2.31,MEDIUM
+Poznan,Health and beauty,Laser eye surgery,Laserowa korekcja wzroku,operacja zaćmy,110,0.4,1.88,MEDIUM
+Poznan,Health and beauty,Laser eye surgery,Laserowa korekcja wzroku,okulista prywatnie,50,1.2,2.63,MEDIUM
+Poznan,Health and beauty,Vet,Weterynarz,weterynarz,8100,3.13,11.33,LOW
+Poznan,Health and beauty,Vet,Weterynarz,klinika weterynaryjna,210,1.85,4.85,LOW
+Poznan,Home and renovation,Plumber,Hydraulik,hydraulik,720,1.58,4.29,LOW
+Poznan,Home and renovation,Plumber,Hydraulik,pogotowie hydrauliczne,70,1.6,4.26,MEDIUM
+Poznan,Home and renovation,Plumber,Hydraulik,hydraulik 24h,10,1.29,3.4,MEDIUM
+Poznan,Home and renovation,Plumber,Hydraulik,udrażnianie kanalizacji,40,1.8,11.2,HIGH
+Poznan,Home and renovation,Plumber,Hydraulik,usługi hydrauliczne,90,1.0,4.2,LOW
+Poznan,Home and renovation,Electrician,Elektryk,elektryk,720,1.25,5.26,LOW
+Poznan,Home and renovation,Electrician,Elektryk,usługi elektryczne,110,1.37,5.3,LOW
+Poznan,Home and renovation,Electrician,Elektryk,pogotowie elektryczne,90,1.55,10.48,MEDIUM
+Poznan,Home and renovation,Roofer,Dekarz,dekarz,590,1.49,2.76,LOW
+Poznan,Home and renovation,Roofer,Dekarz,naprawa dachu,30,1.56,5.05,MEDIUM
+Poznan,Home and renovation,Roofer,Dekarz,usługi dekarskie,70,1.24,2.46,LOW
+Poznan,Home and renovation,Windows and doors,Okna i drzwi,okna pcv,170,1.97,9.82,HIGH
+Poznan,Home and renovation,Windows and doors,Okna i drzwi,okna pcv cena,10,0.56,2.21,HIGH
+Poznan,Home and renovation,Windows and doors,Okna i drzwi,wymiana okien,70,1.55,3.46,LOW
+Poznan,Home and renovation,Windows and doors,Okna i drzwi,drzwi zewnętrzne,1900,0.5,2.57,HIGH
+Poznan,Home and renovation,Windows and doors,Okna i drzwi,okna drewniane,110,1.58,7.87,HIGH
+Poznan,Home and renovation,Heat pumps,Pompy ciepła,pompa ciepła,1900,1.33,3.76,HIGH
+Poznan,Home and renovation,Heat pumps,Pompy ciepła,pompa ciepła cena,170,0.75,2.36,HIGH
+Poznan,Home and renovation,Heat pumps,Pompy ciepła,montaż pompy ciepła,50,3.77,14.9,HIGH
+Poznan,Home and renovation,Heat pumps,Pompy ciepła,pompa ciepła powietrze woda,90,1.18,2.92,HIGH
+Poznan,Home and renovation,Solar panels,Fotowoltaika,fotowoltaika,3600,3.34,17.16,LOW
+Poznan,Home and renovation,Solar panels,Fotowoltaika,panele fotowoltaiczne,880,0.38,2.82,HIGH
+Poznan,Home and renovation,Solar panels,Fotowoltaika,fotowoltaika cena,20,1.09,2.81,HIGH
+Poznan,Home and renovation,Solar panels,Fotowoltaika,magazyn energii,1000,0.8,3.55,HIGH
+Poznan,Home and renovation,Solar panels,Fotowoltaika,instalacja fotowoltaiczna,110,1.53,5.9,HIGH
+Poznan,Home and renovation,Air conditioning,Klimatyzacja,klimatyzacja,1900,0.48,3.04,HIGH
+Poznan,Home and renovation,Air conditioning,Klimatyzacja,klimatyzacja do domu,590,0.86,2.67,HIGH
+Poznan,Home and renovation,Air conditioning,Klimatyzacja,montaż klimatyzacji,390,2.66,12.68,MEDIUM
+Poznan,Home and renovation,Air conditioning,Klimatyzacja,klimatyzacja cena z montażem,30,1.01,2.64,HIGH
+Poznan,Home and renovation,Home renovation,Wykończenie wnętrz,wykończenie mieszkania,110,3.08,10.23,MEDIUM
+Poznan,Home and renovation,Home renovation,Wykończenie wnętrz,remont mieszkania,70,3.31,12.59,LOW
+Poznan,Home and renovation,Home renovation,Wykończenie wnętrz,wykończenie wnętrz,70,3.13,11.44,MEDIUM
+Poznan,Home and renovation,Home renovation,Wykończenie wnętrz,firma remontowa,50,2.26,9.41,LOW
+Poznan,Home and renovation,Home renovation,Wykończenie wnętrz,remont łazienki,140,1.06,4.44,MEDIUM
+Poznan,Home and renovation,Fitted kitchens,Kuchnie na wymiar,kuchnie na wymiar,320,1.8,5.98,HIGH
+Poznan,Home and renovation,Fitted kitchens,Kuchnie na wymiar,meble kuchenne na wymiar,170,1.8,5.9,HIGH
+Poznan,Home and renovation,Fitted kitchens,Kuchnie na wymiar,meble na wymiar,590,1.38,6.13,HIGH
+Poznan,Home and renovation,Fitted kitchens,Kuchnie na wymiar,szafy na wymiar,590,0.78,3.14,HIGH
+Poznan,Home and renovation,Removals,Przeprowadzki,przeprowadzki,260,2.0,7.17,MEDIUM
+Poznan,Home and renovation,Removals,Przeprowadzki,firma przeprowadzkowa,70,1.74,8.29,MEDIUM
+Poznan,Home and renovation,Removals,Przeprowadzki,przeprowadzki cennik,10,0.98,4.5,HIGH
+Poznan,Home and renovation,Removals,Przeprowadzki,transport mebli,50,1.99,7.93,HIGH
+Poznan,Home and renovation,Cleaning company,Firma sprzątająca,firma sprzątająca,210,1.72,5.31,LOW
+Poznan,Home and renovation,Cleaning company,Firma sprzątająca,sprzątanie biur,170,2.85,25.06,MEDIUM
+Poznan,Home and renovation,Cleaning company,Firma sprzątająca,sprzątanie mieszkań,140,1.1,4.43,HIGH
+Poznan,Home and renovation,Cleaning company,Firma sprzątająca,mycie okien,170,0.72,4.15,HIGH
+Poznan,Home and renovation,Cleaning company,Firma sprzątająca,pranie tapicerki,140,1.54,8.74,HIGH
+Poznan,Home and renovation,Locksmith,Ślusarz,ślusarz,480,1.76,9.63,LOW
+Poznan,Home and renovation,Locksmith,Ślusarz,pogotowie ślusarskie,90,3.51,28.4,MEDIUM
+Poznan,Home and renovation,Locksmith,Ślusarz,otwieranie drzwi,50,3.14,17.5,MEDIUM
+Poznan,Home and renovation,Locksmith,Ślusarz,awaryjne otwieranie zamków,30,2.92,9.53,MEDIUM
+Poznan,Automotive,Car detailing,Auto detailing,auto detailing,320,1.31,4.89,LOW
+Poznan,Automotive,Car detailing,Auto detailing,detailing samochodowy,90,0.86,2.93,HIGH
+Poznan,Automotive,Car detailing,Auto detailing,powłoka ceramiczna,170,0.69,4.18,HIGH
+Poznan,Automotive,Car detailing,Auto detailing,folia ppf,260,0.75,3.69,HIGH
+Poznan,Automotive,Car detailing,Auto detailing,korekta lakieru,50,0.78,2.55,LOW
+Poznan,Automotive,Car mechanic,Mechanik,mechanik,3600,1.32,4.06,LOW
+Poznan,Automotive,Car mechanic,Mechanik,warsztat samochodowy,2400,1.7,6.64,LOW
+Poznan,Automotive,Car mechanic,Mechanik,serwis samochodowy,720,2.02,8.78,MEDIUM
+Poznan,Automotive,Car mechanic,Mechanik,wymiana rozrządu,170,2.08,10.58,LOW
+Poznan,Automotive,Car mechanic,Mechanik,naprawa skrzyni biegów,140,1.68,6.85,MEDIUM
+Poznan,Automotive,Car rental,Wynajem samochodów,wynajem samochodów,480,1.53,6.56,HIGH
+Poznan,Automotive,Car rental,Wynajem samochodów,wypożyczalnia samochodów,880,1.61,5.89,MEDIUM
+Poznan,Automotive,Car rental,Wynajem samochodów,wynajem aut,390,1.84,6.27,HIGH
+Poznan,Automotive,Car rental,Wynajem samochodów,wynajem długoterminowy,720,1.28,6.46,HIGH
+Poznan,Automotive,Roadside assistance,Pomoc drogowa,pomoc drogowa,720,5.61,20.77,MEDIUM
+Poznan,Automotive,Roadside assistance,Pomoc drogowa,laweta,590,4.61,16.88,MEDIUM
+Poznan,Automotive,Roadside assistance,Pomoc drogowa,pomoc drogowa 24h,10,4.72,16.79,MEDIUM
+Poznan,Automotive,Car buying service,Skup aut,skup aut,480,2.88,9.53,MEDIUM
+Poznan,Automotive,Car buying service,Skup aut,skup samochodów,140,2.16,10.18,MEDIUM
+Poznan,Automotive,Car buying service,Skup aut,skup aut za gotówkę,20,2.05,9.78,HIGH
+Poznan,Automotive,Car buying service,Skup aut,skup aut uszkodzonych,30,3.19,8.79,HIGH
+Poznan,Finance,Accounting firm,Biuro rachunkowe,biuro rachunkowe,1000,9.43,76.64,LOW
+Poznan,Finance,Accounting firm,Biuro rachunkowe,księgowość online,110,14.18,105.16,HIGH
+Poznan,Finance,Accounting firm,Biuro rachunkowe,księgowa,590,5.14,22.52,LOW
+Poznan,Finance,Accounting firm,Biuro rachunkowe,usługi księgowe,110,8.55,20.35,MEDIUM
+Poznan,Finance,Accounting firm,Biuro rachunkowe,księgowość dla firm,10,5.85,42.39,HIGH
+Poznan,Finance,Estate agent,Biuro nieruchomości,biuro nieruchomości,880,3.48,11.18,LOW
+Poznan,Finance,Estate agent,Biuro nieruchomości,sprzedaż mieszkania,170,0.36,5.52,MEDIUM
+Poznan,Finance,Estate agent,Biuro nieruchomości,skup mieszkań,20,31.63,90.84,HIGH
+Poznan,Finance,Estate agent,Biuro nieruchomości,skup nieruchomości,40,12.82,56.02,HIGH
+Poznan,Finance,Estate agent,Biuro nieruchomości,wycena mieszkania,40,2.07,4.87,HIGH
+Poznan,Education,English course,Kurs angielskiego,kurs angielskiego,110,4.59,17.06,HIGH
+Poznan,Education,English course,Kurs angielskiego,szkoła językowa,320,6.36,23.19,MEDIUM
+Poznan,Education,English course,Kurs angielskiego,angielski online,140,8.51,51.09,HIGH
+Poznan,Education,English course,Kurs angielskiego,korepetycje z angielskiego,70,4.17,18.98,HIGH
+Poznan,Education,Driving school,Prawo jazdy,szkoła jazdy,880,1.4,2.87,MEDIUM
+Poznan,Education,Driving school,Prawo jazdy,kurs prawa jazdy,170,1.06,2.23,MEDIUM
+Poznan,Education,Driving school,Prawo jazdy,kurs prawa jazdy cena,50,1.1,1.91,MEDIUM
+Poznan,Business services,Translation services,Tłumaczenia,biuro tłumaczeń,110,4.49,41.96,LOW
+Poznan,Business services,Translation services,Tłumaczenia,tłumacz przysięgły,210,4.09,13.65,LOW
+Poznan,Business services,Translation services,Tłumaczenia,tłumaczenia przysięgłe,70,6.38,18.02,MEDIUM
+Poznan,Business services,Translation services,Tłumaczenia,tłumaczenie dokumentów,30,4.42,20.29,MEDIUM
+Poznan,Business services,Staffing agency,Agencja pracy,agencja pracy,390,1.33,4.28,MEDIUM
+Poznan,Business services,Staffing agency,Agencja pracy,agencja pracy tymczasowej,110,1.57,5.28,MEDIUM
+Poznan,Business services,Staffing agency,Agencja pracy,pracownicy z zagranicy,10,1.69,8.5,HIGH
+Poznan,Events and leisure,Wedding venue,Sala weselna,sala weselna,1300,1.07,3.22,LOW
+Poznan,Events and leisure,Wedding venue,Sala weselna,sale weselne,260,0.67,2.58,MEDIUM
+Poznan,Events and leisure,Wedding venue,Sala weselna,wesele,2400,1.78,5.31,LOW
+Poznan,Events and leisure,Wedding venue,Sala weselna,dom weselny,210,1.42,5.25,LOW
+Poznan,Events and leisure,Wedding photographer,Fotograf ślubny,fotograf ślubny,40,1.37,5.0,LOW
+Poznan,Events and leisure,Wedding photographer,Fotograf ślubny,fotograf na wesele,10,1.25,4.77,HIGH
+Poznan,Events and leisure,Wedding photographer,Fotograf ślubny,kamerzysta na wesele,20,1.23,2.94,HIGH
+Poznan,Events and leisure,Meal delivery diet,Catering dietetyczny,catering dietetyczny,480,3.61,18.35,HIGH
+Poznan,Events and leisure,Meal delivery diet,Catering dietetyczny,dieta pudełkowa,390,2.57,13.44,HIGH
+Poznan,Events and leisure,Meal delivery diet,Catering dietetyczny,catering dietetyczny ranking,10,2.16,15.25,HIGH
+Poznan,Events and leisure,Gym and personal trainer,Siłownia i trener,siłownia,9900,1.01,6.39,MEDIUM
+Poznan,Events and leisure,Gym and personal trainer,Siłownia i trener,trener personalny,320,1.54,5.62,MEDIUM
+Poznan,Events and leisure,Gym and personal trainer,Siłownia i trener,karnet na siłownię,90,0.8,3.43,MEDIUM
+Poznan,Events and leisure,Gym and personal trainer,Siłownia i trener,trening personalny,50,1.27,3.96,MEDIUM
+Gdansk,Law,Divorce lawyer,"Adwokat, rozwód",adwokat rozwód,50,8.63,36.81,MEDIUM
+Gdansk,Law,Divorce lawyer,"Adwokat, rozwód",adwokat od rozwodów,10,6.99,30.31,HIGH
+Gdansk,Law,Divorce lawyer,"Adwokat, rozwód",pozew o rozwód,210,1.46,3.71,MEDIUM
+Gdansk,Health and beauty,Dental implants,Implanty zębów,implanty zębów,210,3.17,18.03,MEDIUM
+Gdansk,Health and beauty,Dental implants,Implanty zębów,implanty zębów cena,260,2.26,7.11,HIGH
+Gdansk,Health and beauty,Dental implants,Implanty zębów,implant zęba,170,2.38,8.21,MEDIUM
+Gdansk,Health and beauty,Dental implants,Implanty zębów,implanty all on 4,20,8.6,55.57,MEDIUM
+Gdansk,Health and beauty,Orthodontist,Ortodonta,ortodonta,880,1.66,8.66,MEDIUM
+Gdansk,Health and beauty,Orthodontist,Ortodonta,aparat na zęby,1900,0.62,1.25,LOW
+Gdansk,Health and beauty,Orthodontist,Ortodonta,aparat ortodontyczny cena,70,0.62,2.14,LOW
+Gdansk,Health and beauty,Orthodontist,Ortodonta,nakładki na zęby,320,1.02,4.62,HIGH
+Gdansk,Health and beauty,Orthodontist,Ortodonta,invisalign,590,4.22,46.33,LOW
+Gdansk,Health and beauty,Dentist,Stomatolog,stomatolog,2400,2.58,8.48,MEDIUM
+Gdansk,Health and beauty,Dentist,Stomatolog,dentysta,2900,2.7,8.56,MEDIUM
+Gdansk,Health and beauty,Dentist,Stomatolog,dentysta prywatnie,10,2.39,5.8,MEDIUM
+Gdansk,Health and beauty,Dentist,Stomatolog,leczenie kanałowe,480,0.04,2.54,LOW
+Gdansk,Health and beauty,Dentist,Stomatolog,wybielanie zębów,590,1.73,5.31,HIGH
+Gdansk,Health and beauty,Aesthetic medicine,Medycyna estetyczna,medycyna estetyczna,260,1.49,4.74,LOW
+Gdansk,Health and beauty,Aesthetic medicine,Medycyna estetyczna,mezoterapia igłowa,590,0.99,3.03,HIGH
+Gdansk,Health and beauty,Aesthetic medicine,Medycyna estetyczna,lifting twarzy,320,0.82,4.1,MEDIUM
+Gdansk,Health and beauty,Psychologist and psychotherapy,Psycholog i psychoterapia,psycholog,880,2.43,7.93,MEDIUM
+Gdansk,Health and beauty,Psychologist and psychotherapy,Psycholog i psychoterapia,psychoterapeuta,210,2.05,8.57,MEDIUM
+Gdansk,Health and beauty,Psychologist and psychotherapy,Psycholog i psychoterapia,psychoterapia,320,2.27,9.46,MEDIUM
+Gdansk,Health and beauty,Psychologist and psychotherapy,Psycholog i psychoterapia,psycholog online,170,8.81,20.84,HIGH
+Gdansk,Health and beauty,Psychologist and psychotherapy,Psycholog i psychoterapia,terapia par,90,2.31,6.14,LOW
+Gdansk,Health and beauty,Physiotherapy,Fizjoterapia,fizjoterapeuta,720,1.66,5.84,MEDIUM
+Gdansk,Health and beauty,Physiotherapy,Fizjoterapia,fizjoterapia,880,1.82,5.46,LOW
+Gdansk,Health and beauty,Physiotherapy,Fizjoterapia,rehabilitacja kręgosłupa,20,1.08,4.94,MEDIUM
+Gdansk,Health and beauty,Physiotherapy,Fizjoterapia,masaż leczniczy,70,1.81,4.11,MEDIUM
+Gdansk,Health and beauty,Laser eye surgery,Laserowa korekcja wzroku,laserowa korekcja wzroku,390,1.95,17.49,MEDIUM
+Gdansk,Health and beauty,Laser eye surgery,Laserowa korekcja wzroku,laserowa korekcja wzroku cena,140,0.83,3.46,MEDIUM
+Gdansk,Health and beauty,Laser eye surgery,Laserowa korekcja wzroku,operacja zaćmy,70,0.4,1.9,LOW
+Gdansk,Health and beauty,Laser eye surgery,Laserowa korekcja wzroku,okulista prywatnie,40,1.19,3.98,MEDIUM
+Gdansk,Health and beauty,Vet,Weterynarz,weterynarz,6600,1.31,11.03,LOW
+Gdansk,Health and beauty,Vet,Weterynarz,weterynarz całodobowy,210,1.31,7.19,LOW
+Gdansk,Health and beauty,Vet,Weterynarz,klinika weterynaryjna,170,2.99,4.83,LOW
+Gdansk,Home and renovation,Plumber,Hydraulik,hydraulik,720,2.02,9.15,LOW
+Gdansk,Home and renovation,Plumber,Hydraulik,pogotowie hydrauliczne,90,2.62,9.46,MEDIUM
+Gdansk,Home and renovation,Plumber,Hydraulik,hydraulik 24h,10,2.56,9.83,HIGH
+Gdansk,Home and renovation,Plumber,Hydraulik,udrażnianie kanalizacji,10,2.62,7.09,MEDIUM
+Gdansk,Home and renovation,Plumber,Hydraulik,usługi hydrauliczne,110,1.79,5.81,LOW
+Gdansk,Home and renovation,Electrician,Elektryk,elektryk,720,2.22,16.29,LOW
+Gdansk,Home and renovation,Electrician,Elektryk,usługi elektryczne,90,2.02,26.36,LOW
+Gdansk,Home and renovation,Electrician,Elektryk,pogotowie elektryczne,90,3.95,26.45,MEDIUM
+Gdansk,Home and renovation,Electrician,Elektryk,instalacja elektryczna w domu,40,7.9,26.48,LOW
+Gdansk,Home and renovation,Roofer,Dekarz,dekarz,390,2.5,8.2,LOW
+Gdansk,Home and renovation,Roofer,Dekarz,naprawa dachu,20,4.39,19.69,HIGH
+Gdansk,Home and renovation,Roofer,Dekarz,usługi dekarskie,70,2.91,7.73,LOW
+Gdansk,Home and renovation,Roofer,Dekarz,remont dachu,30,4.09,17.45,LOW
+Gdansk,Home and renovation,Windows and doors,Okna i drzwi,okna pcv,140,1.2,4.29,HIGH
+Gdansk,Home and renovation,Windows and doors,Okna i drzwi,okna pcv cena,20,0.37,2.07,HIGH
+Gdansk,Home and renovation,Windows and doors,Okna i drzwi,wymiana okien,70,1.31,4.08,MEDIUM
+Gdansk,Home and renovation,Windows and doors,Okna i drzwi,drzwi zewnętrzne,1600,0.6,2.91,HIGH
+Gdansk,Home and renovation,Windows and doors,Okna i drzwi,okna drewniane,110,3.01,4.77,HIGH
+Gdansk,Home and renovation,Heat pumps,Pompy ciepła,pompa ciepła,1600,1.18,3.36,HIGH
+Gdansk,Home and renovation,Heat pumps,Pompy ciepła,pompa ciepła cena,140,0.67,1.83,HIGH
+Gdansk,Home and renovation,Heat pumps,Pompy ciepła,montaż pompy ciepła,40,1.76,15.79,MEDIUM
+Gdansk,Home and renovation,Heat pumps,Pompy ciepła,pompa ciepła powietrze woda,70,1.18,2.61,HIGH
+Gdansk,Home and renovation,Solar panels,Fotowoltaika,fotowoltaika,2400,3.08,16.33,MEDIUM
+Gdansk,Home and renovation,Solar panels,Fotowoltaika,panele fotowoltaiczne,720,0.65,3.02,HIGH
+Gdansk,Home and renovation,Solar panels,Fotowoltaika,fotowoltaika cena,20,1.13,3.53,HIGH
+Gdansk,Home and renovation,Solar panels,Fotowoltaika,magazyn energii,720,0.76,3.72,HIGH
+Gdansk,Home and renovation,Solar panels,Fotowoltaika,instalacja fotowoltaiczna,70,1.98,4.39,HIGH
+Gdansk,Home and renovation,Air conditioning,Klimatyzacja,klimatyzacja,1000,0.78,6.67,HIGH
+Gdansk,Home and renovation,Air conditioning,Klimatyzacja,klimatyzacja do domu,590,1.28,6.68,HIGH
+Gdansk,Home and renovation,Air conditioning,Klimatyzacja,montaż klimatyzacji,170,4.09,10.21,HIGH
+Gdansk,Home and renovation,Air conditioning,Klimatyzacja,klimatyzacja cena z montażem,10,0.82,6.3,HIGH
+Gdansk,Home and renovation,Home renovation,Wykończenie wnętrz,wykończenie mieszkania,90,9.4,42.39,MEDIUM
+Gdansk,Home and renovation,Home renovation,Wykończenie wnętrz,remont mieszkania,50,3.72,14.99,MEDIUM
+Gdansk,Home and renovation,Home renovation,Wykończenie wnętrz,wykończenie wnętrz,30,9.55,21.74,MEDIUM
+Gdansk,Home and renovation,Home renovation,Wykończenie wnętrz,firma remontowa,40,6.15,14.79,MEDIUM
+Gdansk,Home and renovation,Home renovation,Wykończenie wnętrz,remont łazienki,140,1.57,5.53,HIGH
+Gdansk,Home and renovation,Fitted kitchens,Kuchnie na wymiar,kuchnie na wymiar,170,1.55,5.92,HIGH
+Gdansk,Home and renovation,Fitted kitchens,Kuchnie na wymiar,meble kuchenne na wymiar,110,1.8,9.05,HIGH
+Gdansk,Home and renovation,Fitted kitchens,Kuchnie na wymiar,meble na wymiar,590,0.98,4.03,MEDIUM
+Gdansk,Home and renovation,Fitted kitchens,Kuchnie na wymiar,szafy na wymiar,390,0.7,2.9,HIGH
+Gdansk,Home and renovation,Removals,Przeprowadzki,przeprowadzki,260,4.31,11.11,LOW
+Gdansk,Home and renovation,Removals,Przeprowadzki,firma przeprowadzkowa,110,4.09,10.52,MEDIUM
+Gdansk,Home and renovation,Removals,Przeprowadzki,przeprowadzki cennik,10,1.82,4.05,MEDIUM
+Gdansk,Home and renovation,Removals,Przeprowadzki,transport mebli,40,3.93,10.48,MEDIUM
+Gdansk,Home and renovation,Cleaning company,Firma sprzątająca,firma sprzątająca,140,2.9,5.68,LOW
+Gdansk,Home and renovation,Cleaning company,Firma sprzątająca,sprzątanie biur,50,4.69,29.01,LOW
+Gdansk,Home and renovation,Cleaning company,Firma sprzątająca,sprzątanie mieszkań,50,1.7,6.54,HIGH
+Gdansk,Home and renovation,Cleaning company,Firma sprzątająca,mycie okien,140,2.21,6.02,HIGH
+Gdansk,Home and renovation,Cleaning company,Firma sprzątająca,pranie tapicerki,170,3.23,8.86,MEDIUM
+Gdansk,Home and renovation,Locksmith,Ślusarz,ślusarz,320,2.61,16.4,LOW
+Gdansk,Home and renovation,Locksmith,Ślusarz,pogotowie ślusarskie,50,3.61,20.51,MEDIUM
+Gdansk,Home and renovation,Locksmith,Ślusarz,otwieranie drzwi,20,8.19,21.05,MEDIUM
+Gdansk,Home and renovation,Locksmith,Ślusarz,awaryjne otwieranie zamków,30,3.92,16.85,HIGH
+Gdansk,Automotive,Car detailing,Auto detailing,auto detailing,260,1.16,3.61,MEDIUM
+Gdansk,Automotive,Car detailing,Auto detailing,detailing samochodowy,50,1.07,2.23,MEDIUM
+Gdansk,Automotive,Car detailing,Auto detailing,powłoka ceramiczna,140,0.78,4.49,HIGH
+Gdansk,Automotive,Car detailing,Auto detailing,folia ppf,210,1.06,6.29,HIGH
+Gdansk,Automotive,Car detailing,Auto detailing,korekta lakieru,50,1.22,2.83,MEDIUM
+Gdansk,Automotive,Car mechanic,Mechanik,mechanik,2400,2.04,6.65,MEDIUM
+Gdansk,Automotive,Car mechanic,Mechanik,warsztat samochodowy,2400,2.72,8.05,MEDIUM
+Gdansk,Automotive,Car mechanic,Mechanik,serwis samochodowy,480,3.02,17.32,MEDIUM
+Gdansk,Automotive,Car mechanic,Mechanik,wymiana rozrządu,110,1.86,8.9,LOW
+Gdansk,Automotive,Car mechanic,Mechanik,naprawa skrzyni biegów,90,1.49,4.72,MEDIUM
+Gdansk,Automotive,Car rental,Wynajem samochodów,wynajem samochodów,390,2.08,7.9,HIGH
+Gdansk,Automotive,Car rental,Wynajem samochodów,wypożyczalnia samochodów,880,2.0,5.46,MEDIUM
+Gdansk,Automotive,Car rental,Wynajem samochodów,wynajem aut,320,2.27,8.02,HIGH
+Gdansk,Automotive,Car rental,Wynajem samochodów,wynajem długoterminowy,590,1.6,7.51,HIGH
+Gdansk,Automotive,Roadside assistance,Pomoc drogowa,pomoc drogowa,480,7.28,20.52,MEDIUM
+Gdansk,Automotive,Roadside assistance,Pomoc drogowa,laweta,480,4.54,21.11,MEDIUM
+Gdansk,Automotive,Roadside assistance,Pomoc drogowa,holowanie,170,5.48,20.15,LOW
+Gdansk,Automotive,Roadside assistance,Pomoc drogowa,pomoc drogowa 24h,10,3.98,12.91,MEDIUM
+Gdansk,Automotive,Car buying service,Skup aut,skup aut,480,4.0,10.6,MEDIUM
+Gdansk,Automotive,Car buying service,Skup aut,skup samochodów,140,3.74,10.24,MEDIUM
+Gdansk,Automotive,Car buying service,Skup aut,skup aut za gotówkę,30,5.91,12.77,MEDIUM
+Gdansk,Automotive,Car buying service,Skup aut,skup aut uszkodzonych,30,4.32,10.1,HIGH
+Gdansk,Finance,Accounting firm,Biuro rachunkowe,biuro rachunkowe,720,9.35,74.45,LOW
+Gdansk,Finance,Accounting firm,Biuro rachunkowe,księgowość online,90,15.93,186.99,HIGH
+Gdansk,Finance,Accounting firm,Biuro rachunkowe,księgowa,390,3.46,20.25,LOW
+Gdansk,Finance,Accounting firm,Biuro rachunkowe,usługi księgowe,70,8.48,29.17,LOW
+Gdansk,Finance,Estate agent,Biuro nieruchomości,biuro nieruchomości,320,4.09,13.05,MEDIUM
+Gdansk,Finance,Estate agent,Biuro nieruchomości,sprzedaż mieszkania,260,0.31,3.87,HIGH
+Gdansk,Finance,Estate agent,Biuro nieruchomości,skup mieszkań,20,28.85,137.53,HIGH
+Gdansk,Finance,Estate agent,Biuro nieruchomości,skup nieruchomości,50,22.0,61.48,HIGH
+Gdansk,Finance,Estate agent,Biuro nieruchomości,wycena mieszkania,50,2.62,7.47,HIGH
+Gdansk,Education,English course,Kurs angielskiego,kurs angielskiego,70,4.24,18.39,HIGH
+Gdansk,Education,English course,Kurs angielskiego,szkoła językowa,210,4.57,19.86,MEDIUM
+Gdansk,Education,English course,Kurs angielskiego,angielski online,90,11.75,61.77,HIGH
+Gdansk,Education,English course,Kurs angielskiego,korepetycje z angielskiego,30,6.0,26.05,HIGH
+Gdansk,Education,Driving school,Prawo jazdy,szkoła jazdy,590,1.22,3.79,MEDIUM
+Gdansk,Education,Driving school,Prawo jazdy,kurs prawa jazdy,320,1.0,2.57,MEDIUM
+Gdansk,Education,Driving school,Prawo jazdy,kurs prawa jazdy cena,40,0.9,2.05,MEDIUM
+Gdansk,Business services,Translation services,Tłumaczenia,biuro tłumaczeń,210,2.96,16.81,LOW
+Gdansk,Business services,Translation services,Tłumaczenia,tłumacz przysięgły,170,4.04,13.77,MEDIUM
+Gdansk,Business services,Translation services,Tłumaczenia,tłumaczenia przysięgłe,50,5.66,20.99,MEDIUM
+Gdansk,Business services,Translation services,Tłumaczenia,tłumaczenie dokumentów,30,6.09,15.36,MEDIUM
+Gdansk,Business services,Staffing agency,Agencja pracy,agencja pracy,210,1.27,3.18,MEDIUM
+Gdansk,Business services,Staffing agency,Agencja pracy,agencja pracy tymczasowej,110,1.1,4.05,MEDIUM
+Gdansk,Events and leisure,Wedding venue,Sala weselna,sala weselna,1000,0.94,2.27,LOW
+Gdansk,Events and leisure,Wedding venue,Sala weselna,sale weselne,170,0.68,2.61,MEDIUM
+Gdansk,Events and leisure,Wedding venue,Sala weselna,wesele,1600,1.89,5.31,LOW
+Gdansk,Events and leisure,Wedding photographer,Fotograf ślubny,fotograf ślubny,40,1.17,6.28,LOW
+Gdansk,Events and leisure,Wedding photographer,Fotograf ślubny,fotograf na wesele,10,0.86,3.79,MEDIUM
+Gdansk,Events and leisure,Wedding photographer,Fotograf ślubny,kamerzysta na wesele,20,2.0,6.94,HIGH
+Gdansk,Events and leisure,Meal delivery diet,Catering dietetyczny,catering dietetyczny,320,3.72,18.8,HIGH
+Gdansk,Events and leisure,Meal delivery diet,Catering dietetyczny,dieta pudełkowa,320,3.02,14.24,HIGH
+Gdansk,Events and leisure,Meal delivery diet,Catering dietetyczny,catering dietetyczny cena,10,2.96,9.31,HIGH
+Gdansk,Events and leisure,Meal delivery diet,Catering dietetyczny,catering dietetyczny ranking,10,17.0,31.13,HIGH
+Gdansk,Events and leisure,Gym and personal trainer,Siłownia i trener,siłownia,8100,0.83,6.98,MEDIUM
+Gdansk,Events and leisure,Gym and personal trainer,Siłownia i trener,trener personalny,320,2.55,48.88,MEDIUM
+Gdansk,Events and leisure,Gym and personal trainer,Siłownia i trener,karnet na siłownię,110,0.69,4.96,MEDIUM
+Gdansk,Events and leisure,Gym and personal trainer,Siłownia i trener,trening personalny,50,1.58,6.21,LOW
+Lodz,Law,Divorce lawyer,"Adwokat, rozwód",adwokat rozwód,50,2.5,17.96,MEDIUM
+Lodz,Law,Divorce lawyer,"Adwokat, rozwód",adwokat od rozwodów,10,6.46,117.51,MEDIUM
+Lodz,Law,Divorce lawyer,"Adwokat, rozwód",pozew o rozwód,210,1.22,5.46,MEDIUM
+Lodz,Law,Criminal defence lawyer,Adwokat karny,adwokat karny,10,18.77,58.77,HIGH
+Lodz,Health and beauty,Dental implants,Implanty zębów,implanty zębów,260,1.38,4.74,MEDIUM
+Lodz,Health and beauty,Dental implants,Implanty zębów,implanty zębów cena,260,1.06,2.65,MEDIUM
+Lodz,Health and beauty,Dental implants,Implanty zębów,implant zęba,170,1.25,3.47,MEDIUM
+Lodz,Health and beauty,Dental implants,Implanty zębów,implanty stomatologiczne,40,1.32,7.8,MEDIUM
+Lodz,Health and beauty,Orthodontist,Ortodonta,ortodonta,590,1.49,6.51,LOW
+Lodz,Health and beauty,Orthodontist,Ortodonta,aparat na zęby,210,1.92,4.83,MEDIUM
+Lodz,Health and beauty,Orthodontist,Ortodonta,aparat ortodontyczny cena,70,1.33,4.04,MEDIUM
+Lodz,Health and beauty,Orthodontist,Ortodonta,nakładki na zęby,320,1.73,3.79,HIGH
+Lodz,Health and beauty,Orthodontist,Ortodonta,invisalign,390,3.15,46.06,MEDIUM
+Lodz,Health and beauty,Dentist,Stomatolog,stomatolog,2900,2.01,5.89,MEDIUM
+Lodz,Health and beauty,Dentist,Stomatolog,dentysta,2400,1.96,6.18,MEDIUM
+Lodz,Health and beauty,Dentist,Stomatolog,dentysta prywatnie,10,2.25,4.8,MEDIUM
+Lodz,Health and beauty,Dentist,Stomatolog,leczenie kanałowe,390,0.65,3.17,LOW
+Lodz,Health and beauty,Dentist,Stomatolog,wybielanie zębów,480,0.93,5.3,HIGH
+Lodz,Health and beauty,Aesthetic medicine,Medycyna estetyczna,medycyna estetyczna,390,1.64,5.37,MEDIUM
+Lodz,Health and beauty,Aesthetic medicine,Medycyna estetyczna,kwas hialuronowy usta,30,0.49,2.08,HIGH
+Lodz,Health and beauty,Aesthetic medicine,Medycyna estetyczna,mezoterapia igłowa,720,0.77,2.22,HIGH
+Lodz,Health and beauty,Aesthetic medicine,Medycyna estetyczna,lifting twarzy,210,0.84,5.24,HIGH
+Lodz,Health and beauty,Psychologist and psychotherapy,Psycholog i psychoterapia,psycholog,880,2.76,8.01,MEDIUM
+Lodz,Health and beauty,Psychologist and psychotherapy,Psycholog i psychoterapia,psychoterapeuta,170,2.64,8.04,MEDIUM
+Lodz,Health and beauty,Psychologist and psychotherapy,Psycholog i psychoterapia,psychoterapia,320,2.67,10.66,MEDIUM
+Lodz,Health and beauty,Psychologist and psychotherapy,Psycholog i psychoterapia,psycholog online,110,8.45,19.64,HIGH
+Lodz,Health and beauty,Psychologist and psychotherapy,Psycholog i psychoterapia,terapia par,40,3.04,8.3,MEDIUM
+Lodz,Health and beauty,Physiotherapy,Fizjoterapia,fizjoterapeuta,480,1.59,4.86,LOW
+Lodz,Health and beauty,Physiotherapy,Fizjoterapia,fizjoterapia,720,1.49,7.46,LOW
+Lodz,Health and beauty,Physiotherapy,Fizjoterapia,rehabilitacja kręgosłupa,20,0.7,8.03,LOW
+Lodz,Health and beauty,Physiotherapy,Fizjoterapia,masaż leczniczy,50,0.81,4.67,MEDIUM
+Lodz,Health and beauty,Laser eye surgery,Laserowa korekcja wzroku,laserowa korekcja wzroku,260,1.94,14.49,MEDIUM
+Lodz,Health and beauty,Laser eye surgery,Laserowa korekcja wzroku,laserowa korekcja wzroku cena,140,0.46,2.24,MEDIUM
+Lodz,Health and beauty,Laser eye surgery,Laserowa korekcja wzroku,operacja zaćmy,90,0.21,1.89,MEDIUM
+Lodz,Health and beauty,Laser eye surgery,Laserowa korekcja wzroku,okulista prywatnie,40,1.16,2.78,MEDIUM
+Lodz,Health and beauty,Vet,Weterynarz,weterynarz,5400,0.46,3.81,LOW
+Lodz,Home and renovation,Plumber,Hydraulik,hydraulik,880,1.32,5.03,LOW
+Lodz,Home and renovation,Plumber,Hydraulik,pogotowie hydrauliczne,70,2.29,10.46,MEDIUM
+Lodz,Home and renovation,Plumber,Hydraulik,hydraulik 24h,10,0.94,12.83,MEDIUM
+Lodz,Home and renovation,Plumber,Hydraulik,udrażnianie kanalizacji,20,2.92,20.99,MEDIUM
+Lodz,Home and renovation,Plumber,Hydraulik,usługi hydrauliczne,320,1.61,14.54,LOW
+Lodz,Home and renovation,Electrician,Elektryk,elektryk,480,0.72,3.98,LOW
+Lodz,Home and renovation,Electrician,Elektryk,usługi elektryczne,90,1.55,5.79,MEDIUM
+Lodz,Home and renovation,Electrician,Elektryk,pogotowie elektryczne,70,1.27,2.83,MEDIUM
+Lodz,Home and renovation,Roofer,Dekarz,dekarz,320,1.64,3.53,LOW
+Lodz,Home and renovation,Roofer,Dekarz,naprawa dachu,40,3.25,10.26,MEDIUM
+Lodz,Home and renovation,Roofer,Dekarz,usługi dekarskie,70,1.68,4.28,LOW
+Lodz,Home and renovation,Roofer,Dekarz,remont dachu,40,3.49,9.94,LOW
+Lodz,Home and renovation,Windows and doors,Okna i drzwi,okna pcv,170,1.26,4.44,HIGH
+Lodz,Home and renovation,Windows and doors,Okna i drzwi,okna pcv cena,10,0.68,2.42,MEDIUM
+Lodz,Home and renovation,Windows and doors,Okna i drzwi,wymiana okien,110,1.22,3.12,MEDIUM
+Lodz,Home and renovation,Windows and doors,Okna i drzwi,drzwi zewnętrzne,1600,0.41,1.95,HIGH
+Lodz,Home and renovation,Windows and doors,Okna i drzwi,okna drewniane,90,0.99,2.78,HIGH
+Lodz,Home and renovation,Heat pumps,Pompy ciepła,pompa ciepła,1600,1.88,7.67,HIGH
+Lodz,Home and renovation,Heat pumps,Pompy ciepła,pompa ciepła cena,110,0.88,2.64,HIGH
+Lodz,Home and renovation,Heat pumps,Pompy ciepła,montaż pompy ciepła,90,3.36,7.95,HIGH
+Lodz,Home and renovation,Heat pumps,Pompy ciepła,pompa ciepła powietrze woda,90,1.46,3.13,HIGH
+Lodz,Home and renovation,Solar panels,Fotowoltaika,fotowoltaika,2400,2.63,17.72,LOW
+Lodz,Home and renovation,Solar panels,Fotowoltaika,panele fotowoltaiczne,720,0.83,3.03,HIGH
+Lodz,Home and renovation,Solar panels,Fotowoltaika,fotowoltaika cena,20,1.67,2.9,HIGH
+Lodz,Home and renovation,Solar panels,Fotowoltaika,magazyn energii,880,0.99,3.48,HIGH
+Lodz,Home and renovation,Solar panels,Fotowoltaika,instalacja fotowoltaiczna,90,1.93,4.3,HIGH
+Lodz,Home and renovation,Air conditioning,Klimatyzacja,klimatyzacja,1600,0.56,4.37,HIGH
+Lodz,Home and renovation,Air conditioning,Klimatyzacja,klimatyzacja do domu,720,0.98,3.44,HIGH
+Lodz,Home and renovation,Air conditioning,Klimatyzacja,montaż klimatyzacji,210,2.13,10.2,MEDIUM
+Lodz,Home and renovation,Home renovation,Wykończenie wnętrz,wykończenie mieszkania,90,2.69,17.67,HIGH
+Lodz,Home and renovation,Home renovation,Wykończenie wnętrz,remont mieszkania,50,2.8,12.01,LOW
+Lodz,Home and renovation,Home renovation,Wykończenie wnętrz,wykończenie wnętrz,30,2.9,11.74,MEDIUM
+Lodz,Home and renovation,Home renovation,Wykończenie wnętrz,remont łazienki,110,0.7,3.78,MEDIUM
+Lodz,Home and renovation,Fitted kitchens,Kuchnie na wymiar,kuchnie na wymiar,140,0.9,4.74,HIGH
+Lodz,Home and renovation,Fitted kitchens,Kuchnie na wymiar,meble kuchenne na wymiar,110,0.7,4.73,HIGH
+Lodz,Home and renovation,Fitted kitchens,Kuchnie na wymiar,meble na wymiar,480,0.74,3.25,HIGH
+Lodz,Home and renovation,Fitted kitchens,Kuchnie na wymiar,szafy na wymiar,390,0.64,2.14,HIGH
+Lodz,Home and renovation,Removals,Przeprowadzki,przeprowadzki,170,2.37,16.59,MEDIUM
+Lodz,Home and renovation,Removals,Przeprowadzki,firma przeprowadzkowa,70,3.12,15.42,MEDIUM
+Lodz,Home and renovation,Removals,Przeprowadzki,przeprowadzki cennik,10,1.39,6.99,MEDIUM
+Lodz,Home and renovation,Removals,Przeprowadzki,transport mebli,40,2.15,9.21,MEDIUM
+Lodz,Home and renovation,Cleaning company,Firma sprzątająca,firma sprzątająca,140,2.55,7.97,LOW
+Lodz,Home and renovation,Cleaning company,Firma sprzątająca,sprzątanie biur,50,0.86,5.29,LOW
+Lodz,Home and renovation,Cleaning company,Firma sprzątająca,sprzątanie mieszkań,50,2.55,7.73,HIGH
+Lodz,Home and renovation,Cleaning company,Firma sprzątająca,mycie okien,140,1.92,5.25,MEDIUM
+Lodz,Home and renovation,Cleaning company,Firma sprzątająca,pranie tapicerki,210,1.92,6.49,MEDIUM
+Lodz,Home and renovation,Locksmith,Ślusarz,ślusarz,260,2.25,17.52,LOW
+Lodz,Home and renovation,Locksmith,Ślusarz,pogotowie ślusarskie,70,3.01,19.65,LOW
+Lodz,Automotive,Car detailing,Auto detailing,auto detailing,210,1.18,5.34,LOW
+Lodz,Automotive,Car detailing,Auto detailing,detailing samochodowy,70,0.96,3.64,HIGH
+Lodz,Automotive,Car detailing,Auto detailing,powłoka ceramiczna,140,0.35,2.31,HIGH
+Lodz,Automotive,Car detailing,Auto detailing,folia ppf,210,0.49,2.81,HIGH
+Lodz,Automotive,Car detailing,Auto detailing,korekta lakieru,30,0.62,1.82,HIGH
+Lodz,Automotive,Car mechanic,Mechanik,mechanik,1900,1.06,3.4,LOW
+Lodz,Automotive,Car mechanic,Mechanik,warsztat samochodowy,1600,1.13,4.95,MEDIUM
+Lodz,Automotive,Car mechanic,Mechanik,serwis samochodowy,590,0.97,4.06,LOW
+Lodz,Automotive,Car mechanic,Mechanik,naprawa skrzyni biegów,70,1.31,5.19,LOW
+Lodz,Automotive,Car rental,Wynajem samochodów,wynajem samochodów,320,1.53,5.71,HIGH
+Lodz,Automotive,Car rental,Wynajem samochodów,wypożyczalnia samochodów,720,1.33,4.86,MEDIUM
+Lodz,Automotive,Car rental,Wynajem samochodów,wynajem aut,260,1.73,6.54,HIGH
+Lodz,Automotive,Car rental,Wynajem samochodów,wynajem długoterminowy,480,1.31,6.62,HIGH
+Lodz,Automotive,Roadside assistance,Pomoc drogowa,pomoc drogowa,390,14.51,76.98,MEDIUM
+Lodz,Automotive,Roadside assistance,Pomoc drogowa,laweta,390,3.43,15.43,MEDIUM
+Lodz,Automotive,Roadside assistance,Pomoc drogowa,holowanie,70,40.63,46.4,MEDIUM
+Lodz,Automotive,Car buying service,Skup aut,skup aut,320,3.09,8.51,MEDIUM
+Lodz,Automotive,Car buying service,Skup aut,skup samochodów,90,3.09,7.01,HIGH
+Lodz,Automotive,Car buying service,Skup aut,skup aut za gotówkę,90,1.64,7.27,MEDIUM
+Lodz,Automotive,Car buying service,Skup aut,skup aut uszkodzonych,20,3.15,7.56,HIGH
+Lodz,Finance,Accounting firm,Biuro rachunkowe,biuro rachunkowe,720,5.92,84.72,LOW
+Lodz,Finance,Accounting firm,Biuro rachunkowe,księgowość online,70,13.77,78.99,HIGH
+Lodz,Finance,Accounting firm,Biuro rachunkowe,księgowa,390,3.57,17.94,LOW
+Lodz,Finance,Accounting firm,Biuro rachunkowe,usługi księgowe,50,5.66,15.18,LOW
+Lodz,Finance,Estate agent,Biuro nieruchomości,biuro nieruchomości,260,2.21,12.48,MEDIUM
+Lodz,Finance,Estate agent,Biuro nieruchomości,sprzedaż mieszkania,140,0.38,8.76,MEDIUM
+Lodz,Finance,Estate agent,Biuro nieruchomości,skup mieszkań,10,57.45,121.78,MEDIUM
+Lodz,Finance,Estate agent,Biuro nieruchomości,skup nieruchomości,30,15.99,80.21,HIGH
+Lodz,Finance,Estate agent,Biuro nieruchomości,wycena mieszkania,40,2.82,5.45,HIGH
+Lodz,Education,English course,Kurs angielskiego,kurs angielskiego,90,3.78,19.19,HIGH
+Lodz,Education,English course,Kurs angielskiego,szkoła językowa,210,4.16,16.13,LOW
+Lodz,Education,English course,Kurs angielskiego,angielski online,90,9.52,48.8,HIGH
+Lodz,Education,English course,Kurs angielskiego,korepetycje z angielskiego,30,2.58,17.26,HIGH
+Lodz,Education,Driving school,Prawo jazdy,szkoła jazdy,590,1.06,3.22,MEDIUM
+Lodz,Education,Driving school,Prawo jazdy,kurs prawa jazdy,110,0.86,1.65,MEDIUM
+Lodz,Education,Driving school,Prawo jazdy,kurs prawa jazdy cena,40,1.04,1.31,MEDIUM
+Lodz,Business services,Translation services,Tłumaczenia,biuro tłumaczeń,90,5.17,42.37,MEDIUM
+Lodz,Business services,Translation services,Tłumaczenia,tłumacz przysięgły,210,3.23,12.49,MEDIUM
+Lodz,Business services,Translation services,Tłumaczenia,tłumaczenia przysięgłe,70,5.37,19.49,MEDIUM
+Lodz,Business services,Translation services,Tłumaczenia,tłumaczenie dokumentów,30,3.27,15.19,HIGH
+Lodz,Business services,Staffing agency,Agencja pracy,agencja pracy,390,1.36,4.09,MEDIUM
+Lodz,Business services,Staffing agency,Agencja pracy,agencja pracy tymczasowej,70,1.15,6.19,MEDIUM
+Lodz,Events and leisure,Wedding venue,Sala weselna,sala weselna,1600,1.74,4.34,LOW
+Lodz,Events and leisure,Wedding venue,Sala weselna,sale weselne,260,0.89,3.78,MEDIUM
+Lodz,Events and leisure,Wedding venue,Sala weselna,wesele,1600,1.51,5.31,LOW
+Lodz,Events and leisure,Wedding venue,Sala weselna,dom weselny,110,3.42,4.73,LOW
+Lodz,Events and leisure,Wedding photographer,Fotograf ślubny,fotograf ślubny,30,1.26,3.8,LOW
+Lodz,Events and leisure,Wedding photographer,Fotograf ślubny,kamerzysta na wesele,30,1.65,3.1,MEDIUM
+Lodz,Events and leisure,Meal delivery diet,Catering dietetyczny,catering dietetyczny,260,3.3,15.71,HIGH
+Lodz,Events and leisure,Meal delivery diet,Catering dietetyczny,dieta pudełkowa,260,2.43,11.39,HIGH
+Lodz,Events and leisure,Gym and personal trainer,Siłownia i trener,siłownia,6600,0.97,6.28,MEDIUM
+Lodz,Events and leisure,Gym and personal trainer,Siłownia i trener,trener personalny,260,0.9,3.75,LOW
+Lodz,Events and leisure,Gym and personal trainer,Siłownia i trener,karnet na siłownię,70,0.85,4.75,MEDIUM
+Lodz,Events and leisure,Gym and personal trainer,Siłownia i trener,trening personalny,110,1.69,5.2,MEDIUM

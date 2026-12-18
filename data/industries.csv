@@ -1,0 +1,56 @@
+industry_en,industry_pl,group,low_bid_pln,high_bid_pln,avg_monthly_searches,keywords_used
+Accounting firm,Biuro rachunkowe,Finance,7.17,79.01,44890,5
+Invoicing and CRM software,Program do faktur i CRM,Business services,6.41,40.3,12660,4
+Loans,Pożyczki,Finance,11.4,33.4,108600,5
+Swiss franc mortgage claims,Frankowicze,Law,9.28,31.24,19160,5
+Roadside assistance,Pomoc drogowa,Automotive,3.75,31.17,51800,4
+Car liability insurance,Ubezpieczenie OC,Finance,10.22,28.44,81700,5
+Dog food,Karma dla psa,Online stores,1.56,27.5,62000,4
+Criminal defence lawyer,Adwokat karny,Law,6.07,25.41,290,3
+English course,Kurs angielskiego,Education,4.5,22.12,12700,4
+Locksmith,Ślusarz,Home and renovation,2.5,19.7,12800,4
+Hosting and servers,Hosting i serwery,Business services,4.35,19.43,17470,5
+Translation services,Tłumaczenia,Business services,4.55,18.67,13100,4
+Injury and accident compensation,Odszkodowania,Law,3.59,16.71,11050,4
+Divorce lawyer,"Adwokat, rozwód",Law,3.56,14.35,9260,5
+Meal delivery diet,Catering dietetyczny,Events and leisure,2.69,13.24,20080,4
+Transport and freight,Transport i spedycja,Business services,3.53,13.06,22400,3
+Estate agent,Biuro nieruchomości,Finance,2.85,11.86,31520,5
+Removals,Przeprowadzki,Home and renovation,2.08,11.23,9710,4
+Home renovation,Wykończenie wnętrz,Home and renovation,2.29,10.53,11600,5
+Programming course,Kurs programowania,Education,2.31,10.31,1860,4
+Electrician,Elektryk,Home and renovation,1.58,9.58,29500,4
+Car buying service,Skup aut,Automotive,2.68,8.86,24000,4
+Cleaning company,Firma sprzątająca,Home and renovation,1.6,8.73,17700,5
+Psychologist and psychotherapy,Psycholog i psychoterapia,Health and beauty,2.1,8.53,50900,5
+Plumber,Hydraulik,Home and renovation,1.59,8.24,29130,5
+Dental implants,Implanty zębów,Health and beauty,1.51,7.89,21550,5
+Hair transplant,Przeszczep włosów,Health and beauty,1.63,7.42,14540,4
+Staffing agency,Agencja pracy,Business services,2.14,7.28,9570,4
+Car mechanic,Mechanik,Automotive,1.79,6.98,159100,5
+Dentist,Stomatolog,Health and beauty,1.48,6.87,178790,5
+Personal bankruptcy,Upadłość konsumencka,Law,1.43,6.69,34960,4
+Car rental,Wynajem samochodów,Automotive,1.45,6.69,62100,4
+Roofer,Dekarz,Home and renovation,1.48,6.53,17110,5
+Gym and personal trainer,Siłownia i trener,Events and leisure,1.18,6.51,213100,4
+Mortgage,Kredyt hipoteczny,Finance,1.36,6.38,145200,5
+Mattresses,Materace,Online stores,1.48,5.82,87400,4
+Windows and doors,Okna i drzwi,Home and renovation,1.03,5.13,70290,5
+Wedding venue,Sala weselna,Events and leisure,1.2,4.87,128000,4
+Vet,Weterynarz,Health and beauty,0.91,4.83,214500,3
+Orthodontist,Ortodonta,Health and beauty,1.1,4.68,61400,5
+Air conditioning,Klimatyzacja,Home and renovation,1.09,4.58,80520,4
+Physiotherapy,Fizjoterapia,Health and beauty,1.33,4.37,52080,4
+Wedding photographer,Fotograf ślubny,Events and leisure,1.39,4.23,4790,4
+Fitted kitchens,Kuchnie na wymiar,Home and renovation,0.92,4.19,46800,4
+Laser eye surgery,Laserowa korekcja wzroku,Health and beauty,0.94,4.13,17000,4
+Aesthetic medicine,Medycyna estetyczna,Health and beauty,0.89,3.68,39280,4
+Car detailing,Auto detailing,Automotive,1.07,3.67,23800,5
+Heat pumps,Pompy ciepła,Home and renovation,1.2,3.65,58200,4
+Solar panels,Fotowoltaika,Home and renovation,1.18,3.54,137820,5
+Perfume,Perfumy,Online stores,0.65,3.05,211820,4
+Furniture,Meble,Online stores,0.59,2.88,181900,5
+Driving school,Prawo jazdy,Education,0.75,1.97,25100,3
+Electric bikes,Rowery elektryczne,Online stores,0.23,1.47,170400,4
+Running shoes,Buty do biegania,Online stores,0.41,1.24,108600,4
+3D printers,Drukarki 3D,Online stores,0.18,1.15,266600,5
